@@ -1,0 +1,5 @@
+scene,captured_count,total_waypoints,failure_category,final_distance_m,min_dist_active_wp_m,avg_heading_error_deg,final_heading_error_deg,max_abs_roll_deg,terminated_reason,crash
+long_wp_east,1,1,PASS,nan,998.7018470669473,2.0877883931870842e-09,1.812338723539142e-09,4.402934662639614e-09,captured_all,False
+long_wp_north,0,1,BANK_LIMIT_TOO_LOW,nan,4800.0,108.67314990588159,125.28580901805731,27.73305582597751,horizon,False
+three_wp_east,2,3,UNKNOWN,nan,2053.130817372771,1.9870372156560732e-09,1.3325234249350615e-09,4.363396954531516e-09,horizon,False
+three_wp_north,0,3,BANK_LIMIT_TOO_LOW,nan,3000.0,121.24354839238907,140.07791049696164,27.73305582597751,horizon,False

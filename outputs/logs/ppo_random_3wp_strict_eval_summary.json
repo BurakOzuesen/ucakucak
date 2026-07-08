@@ -1,0 +1,19 @@
+{
+  "capture_radius_m": 150.0,
+  "max_steps": 4000.0,
+  "episodes": 20.0,
+  "mean_captured_waypoints": 0.0,
+  "max_captured_waypoints": 0.0,
+  "success_rate_all_waypoints": 0.0,
+  "mean_final_distance": 244.7021568989838,
+  "crash_rate": 1.0,
+  "timeout_rate": 0.0,
+  "model_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\models\\random_3wp_until_3of3\\checkpoint_100k.zip",
+  "eval_csv": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\ppo_random_3wp_strict_eval.csv",
+  "has_strict_3of3": false,
+  "best_strict_3of3_seed": null,
+  "best_strict_capture_events": [],
+  "strict_trace_csv": null,
+  "strict_plot": null,
+  "capture_events_csv": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\random_3wp_strict_3of3_capture_events.csv"
+}

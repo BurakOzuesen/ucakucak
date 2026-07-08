@@ -1,0 +1,76 @@
+{
+  "scene_stats": {
+    "single_wp_north": {
+      "mean_captured": 1.0,
+      "success_rate_3of3": 1.0,
+      "crash_rate": 0.0,
+      "timeout_rate": 0.0,
+      "pass_rate": 1.0
+    },
+    "single_wp_east": {
+      "mean_captured": 1.0,
+      "success_rate_3of3": 1.0,
+      "crash_rate": 0.0,
+      "timeout_rate": 0.0,
+      "pass_rate": 1.0
+    },
+    "single_wp_south": {
+      "mean_captured": 0.0,
+      "success_rate_3of3": 0.0,
+      "crash_rate": 1.0,
+      "timeout_rate": 0.0,
+      "pass_rate": 0.0
+    },
+    "single_wp_west": {
+      "mean_captured": 0.0,
+      "success_rate_3of3": 0.0,
+      "crash_rate": 1.0,
+      "timeout_rate": 0.0,
+      "pass_rate": 0.0
+    },
+    "three_wp_north": {
+      "mean_captured": 1.0,
+      "success_rate_3of3": 0.0,
+      "crash_rate": 1.0,
+      "timeout_rate": 0.0,
+      "pass_rate": 0.0
+    },
+    "three_wp_east": {
+      "mean_captured": 1.0,
+      "success_rate_3of3": 0.0,
+      "crash_rate": 1.0,
+      "timeout_rate": 0.0,
+      "pass_rate": 0.0
+    },
+    "randomized_easy_x_current": {
+      "mean_captured": 1.4,
+      "success_rate_3of3": 0.2,
+      "crash_rate": 0.8,
+      "timeout_rate": 0.0,
+      "pass_rate": 0.2
+    },
+    "randomized_easy_y_northbound": {
+      "mean_captured": 1.2,
+      "success_rate_3of3": 0.0,
+      "crash_rate": 1.0,
+      "timeout_rate": 0.0,
+      "pass_rate": 0.0
+    }
+  },
+  "bearing_audit": {
+    "current_formula": "degrees(atan2(dx_m, dy_m)) % 360  where dx=east, dy=north",
+    "alternative_math_atan2_dy_dx": "degrees(atan2(dy_m, dx_m)) % 360  (standard math angle)",
+    "heading_error_formula": "((target - current + 180) % 360) - 180",
+    "local_x_convention": "east (lon offset)",
+    "local_y_convention": "north (lat offset)",
+    "mismatch_found": false,
+    "fix_applied": false,
+    "notes": "Nav bearing uses atan2(east, north). Math angle uses atan2(north, east)."
+  },
+  "decision_case": "Case2_east_pass_three_wp_fail",
+  "recommended_actions": [
+    "Increase post_capture_hold_steps to 25-50",
+    "Reduce max_target_heading_change_deg_per_step to 0.5-0.8"
+  ],
+  "episodes": 40
+}

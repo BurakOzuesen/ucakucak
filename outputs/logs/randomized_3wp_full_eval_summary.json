@@ -1,0 +1,40 @@
+{
+  "stage": "full",
+  "episodes_per_policy": 30,
+  "ppo": {
+    "mean_captured": 2.3,
+    "success_rate_3of3": 0.4666666666666667,
+    "max_captured": 3.0,
+    "mean_final_distance_m": 3581.0977067854456,
+    "mean_reward": -2997.9461220637263,
+    "crash_rate": 0.0,
+    "timeout_rate": 0.5333333333333333,
+    "mean_path_length_m": 4725.570985813601,
+    "mean_capture_distance_m": 219.04693185621434
+  },
+  "random": {
+    "mean_captured": 2.1,
+    "success_rate_3of3": 0.36666666666666664,
+    "max_captured": 3.0,
+    "mean_final_distance_m": 4226.944670128251,
+    "mean_reward": -3875.7706414250597,
+    "crash_rate": 0.0,
+    "timeout_rate": 0.6333333333333333,
+    "mean_path_length_m": 5427.323527863691,
+    "mean_capture_distance_m": 219.12267646656113
+  },
+  "teacher": {
+    "mean_captured": 2.3666666666666667,
+    "success_rate_3of3": 0.5666666666666667,
+    "max_captured": 3.0,
+    "mean_final_distance_m": 3014.6563167772097,
+    "mean_reward": -2092.1990620063507,
+    "crash_rate": 0.0,
+    "timeout_rate": 0.43333333333333335,
+    "mean_path_length_m": 4013.392771477044,
+    "mean_capture_distance_m": 219.17490057648465
+  },
+  "verdict": "PARTIAL",
+  "model_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\models\\randomized_3wp_full_agent.zip",
+  "n_3of3_replays": 5
+}

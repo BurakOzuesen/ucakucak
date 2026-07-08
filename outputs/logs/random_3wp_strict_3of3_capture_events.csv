@@ -1,0 +1,1 @@
+episode,waypoint_index,step,sim_time_sec,aircraft_local_x_m,aircraft_local_y_m,waypoint_x_m,waypoint_y_m,distance_to_waypoint_m,capture_radius_m,distance_ratio,strict_valid,captured_bool

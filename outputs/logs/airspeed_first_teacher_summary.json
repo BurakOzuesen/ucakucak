@@ -1,0 +1,60 @@
+{
+  "scene_stats": {
+    "straight_level_teacher_hold": {
+      "mean_captured": 0.0,
+      "crash_rate": 0.0,
+      "min_speed_kts": 87.73654932480645,
+      "min_altitude_ft": 3028.8077155426145,
+      "success_3of3_rate": 0.0,
+      "passed": true
+    },
+    "long_wp_east_1200": {
+      "mean_captured": 1.0,
+      "crash_rate": 0.0,
+      "min_speed_kts": 87.73654939216735,
+      "min_altitude_ft": 3028.8077155426145,
+      "success_3of3_rate": 1.0,
+      "passed": true
+    },
+    "long_wp_north_1200": {
+      "mean_captured": 0.6666666666666666,
+      "crash_rate": 0.0,
+      "min_speed_kts": 87.74569739215256,
+      "min_altitude_ft": 3028.7645388171077,
+      "success_3of3_rate": 0.6666666666666666,
+      "passed": false
+    },
+    "three_wp_east": {
+      "mean_captured": 3.0,
+      "crash_rate": 0.0,
+      "min_speed_kts": 87.73654950882806,
+      "min_altitude_ft": 3028.8077155426145,
+      "success_3of3_rate": 1.0,
+      "passed": true
+    },
+    "three_wp_north": {
+      "mean_captured": 3.0,
+      "crash_rate": 0.0,
+      "min_speed_kts": 87.74569744498213,
+      "min_altitude_ft": 3028.7645388171077,
+      "success_3of3_rate": 1.0,
+      "passed": true
+    },
+    "randomized_easy_x_current": {
+      "mean_captured": 3.0,
+      "crash_rate": 0.0,
+      "min_speed_kts": 87.73655227104021,
+      "min_altitude_ft": 3028.8076852299273,
+      "success_3of3_rate": 1.0,
+      "passed": true
+    },
+    "randomized_easy_y_northbound": {
+      "mean_captured": 3.0,
+      "crash_rate": 0.0,
+      "min_speed_kts": 87.7454918778675,
+      "min_altitude_ft": 3028.762500103563,
+      "success_3of3_rate": 1.0,
+      "passed": true
+    }
+  }
+}

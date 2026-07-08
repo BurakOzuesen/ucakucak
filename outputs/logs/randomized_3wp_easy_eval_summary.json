@@ -1,0 +1,40 @@
+{
+  "stage": "easy",
+  "episodes_per_policy": 30,
+  "ppo": {
+    "mean_captured": 1.0,
+    "success_rate_3of3": 0.0,
+    "max_captured": 1.0,
+    "mean_final_distance_m": 547.1365726197663,
+    "mean_reward": -2192.071620579945,
+    "crash_rate": 1.0,
+    "timeout_rate": 0.0,
+    "mean_path_length_m": 378.7485163054104,
+    "mean_capture_distance_m": 219.31643742893436
+  },
+  "random": {
+    "mean_captured": 1.0333333333333334,
+    "success_rate_3of3": 0.0,
+    "max_captured": 2.0,
+    "mean_final_distance_m": 506.4327801427031,
+    "mean_reward": -2190.1295351057297,
+    "crash_rate": 1.0,
+    "timeout_rate": 0.0,
+    "mean_path_length_m": 372.0306997861415,
+    "mean_capture_distance_m": 219.4436233084994
+  },
+  "teacher": {
+    "mean_captured": 1.0,
+    "success_rate_3of3": 0.0,
+    "max_captured": 1.0,
+    "mean_final_distance_m": 513.1416892278187,
+    "mean_reward": -4.9133864896067275e+30,
+    "crash_rate": 0.9333333333333333,
+    "timeout_rate": 0.0,
+    "mean_path_length_m": 411.1693301991866,
+    "mean_capture_distance_m": 219.51704272363017
+  },
+  "verdict": "FAIL",
+  "model_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\models\\randomized_3wp_easy_agent.zip",
+  "n_3of3_replays": 0
+}

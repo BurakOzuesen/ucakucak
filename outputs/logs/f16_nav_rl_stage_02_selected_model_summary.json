@@ -1,0 +1,83 @@
+{
+  "generated_at": "2026-07-08T14:04:10.566122+00:00",
+  "selected": "stage01_selected",
+  "source_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\models\\f16_nav_rl_stage_01_selected_agent.zip",
+  "selected_model_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\models\\f16_nav_rl_stage_02_selected_agent.zip",
+  "selection_reason": "crash-free max mean_captured; tie-break: three_wp_north, distance, saturation",
+  "tie_breakers_used": [
+    "no_stage02_improvement_keep_stage01"
+  ],
+  "improved_over_stage01": false,
+  "kept_stage01_no_improvement": true,
+  "verdict_hint": "NO_IMPROVEMENT_KEEP_STAGE01",
+  "stage01_baseline": {
+    "source": "f16_nav_rl_stage_01_robust_eval_summary.json",
+    "policy": "ppo_final_as_stage01_selected",
+    "mean_captured_count": 1.5,
+    "capture_ratio": 0.8333333333333335,
+    "three_wp_north_capture_ratio": 0.6666666666666667,
+    "three_wp_north_mean_captured": 2.0,
+    "crash_rate": 0.0,
+    "unsafe_rate": 0.0
+  },
+  "saturation_rate": {
+    "stage01_selected": 0.0,
+    "stage02_best": 0.0,
+    "stage02_final": 0.0
+  },
+  "candidates": {
+    "stage01_selected": {
+      "episodes": 100,
+      "mean_captured_count": 1.5,
+      "capture_ratio": 0.8333333333333335,
+      "success_rate_full_capture": 0.5,
+      "full_success_rate": 0.5,
+      "crash_rate": 0.0,
+      "unsafe_rate": 0.0,
+      "mean_reward": -32451.368490367913,
+      "reward_std": 6936.233098265794,
+      "min_speed_kts": 243.5283215546501,
+      "min_altitude_ft": 6866.781103309244,
+      "max_abs_roll_deg": 57.94179955565518,
+      "mean_final_distance_to_active_wp_m": 2771.373834343561,
+      "mean_total_waypoints": 2.0
+    },
+    "stage02_best": {
+      "episodes": 100,
+      "mean_captured_count": 1.5,
+      "capture_ratio": 0.8333333333333335,
+      "success_rate_full_capture": 0.5,
+      "full_success_rate": 0.5,
+      "crash_rate": 0.0,
+      "unsafe_rate": 0.0,
+      "mean_reward": -33672.864405321045,
+      "reward_std": 7926.9423438258045,
+      "min_speed_kts": 243.32376163394156,
+      "min_altitude_ft": 6900.441150046885,
+      "max_abs_roll_deg": 57.93791089664297,
+      "mean_final_distance_to_active_wp_m": 4023.1640019631036,
+      "mean_total_waypoints": 2.0
+    },
+    "stage02_final": {
+      "episodes": 100,
+      "mean_captured_count": 1.5,
+      "capture_ratio": 0.8333333333333335,
+      "success_rate_full_capture": 0.5,
+      "full_success_rate": 0.5,
+      "crash_rate": 0.0,
+      "unsafe_rate": 0.0,
+      "mean_reward": -33933.13803178446,
+      "reward_std": 8074.8765601476625,
+      "min_speed_kts": 246.89600960865542,
+      "min_altitude_ft": 6799.161256879568,
+      "max_abs_roll_deg": 57.82958986730006,
+      "mean_final_distance_to_active_wp_m": 3977.8430926105857,
+      "mean_total_waypoints": 2.0
+    }
+  },
+  "stage01_vs_winner": {
+    "stage01_mean_captured": 1.5,
+    "winner_mean_captured": 1.5,
+    "delta": 0.0
+  }
+}

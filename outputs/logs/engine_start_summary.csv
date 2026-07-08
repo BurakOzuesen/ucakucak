@@ -1,0 +1,5 @@
+strategy,rpm_max,rpm_final,thrust_max,thrust_final,running_final,success_bool,notes
+A,0.0,0.0,-0.0,-0.0,0.0,False,set-running + throttle/mixture priming only
+B,0.0,0.0,-0.0,-0.0,0.0,False,repeated set-running for 100 internal steps
+C,2069.205109686543,2069.205109686543,227.7427454590355,227.7427454590355,1.0,True,magneto_cmd=3 + starter_cmd=1 + throttle ramp 0.2->0.8 (400 starter steps)
+D,1165.0559827171212,1165.0559827171212,-0.0,-1.1240100141813518,1.0,True,"load_ic(reset01) FAIL: load_ic() takes exactly 2 positional arguments (1 given); load_ic(reset00) FAIL: load_ic() takes exactly 2 positional arguments (1 given); load_ic(reset01, path) OK; OK set systems/electrical/battery-switch=1.0; OK set systems/electrical/master-switch=1.0; OK set systems/engine/fuel-pump=1.0; OK set systems/fuel/fuel-pump=1.0; OK set systems/fuel/tank-selector=1.0; OK set propulsion/magneto_cmd=3.0; OK set propulsion/starter_cmd=1.0; OK set fcs/mixture-cmd-norm=1.0; OK set throttle=0.2 via fcs/throttle-cmd-norm; engine running rpm_max=1165.1 thrust_max=16.7; post-IC auto_start success=True"

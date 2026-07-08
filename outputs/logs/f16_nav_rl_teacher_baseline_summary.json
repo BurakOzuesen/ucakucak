@@ -1,0 +1,146 @@
+{
+  "generated_at": "2026-07-08T11:48:43.921623+00:00",
+  "episodes": 12,
+  "crash_rate": 0.0,
+  "scene_means": {
+    "long_wp_east": {
+      "mean_captured": 1.0,
+      "crash_rate": 0.0
+    },
+    "long_wp_north": {
+      "mean_captured": 1.0,
+      "crash_rate": 0.0
+    },
+    "three_wp_east": {
+      "mean_captured": 2.0,
+      "crash_rate": 0.0
+    },
+    "three_wp_north": {
+      "mean_captured": 1.0,
+      "crash_rate": 0.0
+    }
+  },
+  "rows": [
+    {
+      "scenario": "long_wp_east",
+      "episode": 0,
+      "captured_count": 1,
+      "total_waypoints": 1,
+      "crash": false,
+      "total_reward": -20457.153641724726,
+      "terminated_reason": "captured_all",
+      "final_distance_m": 1998.3944365759771
+    },
+    {
+      "scenario": "long_wp_east",
+      "episode": 1,
+      "captured_count": 1,
+      "total_waypoints": 1,
+      "crash": false,
+      "total_reward": -20457.153641724726,
+      "terminated_reason": "captured_all",
+      "final_distance_m": 1998.3944365759771
+    },
+    {
+      "scenario": "long_wp_east",
+      "episode": 2,
+      "captured_count": 1,
+      "total_waypoints": 1,
+      "crash": false,
+      "total_reward": -20457.153641724726,
+      "terminated_reason": "captured_all",
+      "final_distance_m": 1998.3944365759771
+    },
+    {
+      "scenario": "long_wp_north",
+      "episode": 0,
+      "captured_count": 1,
+      "total_waypoints": 1,
+      "crash": false,
+      "total_reward": -34962.36586835845,
+      "terminated_reason": "captured_all",
+      "final_distance_m": 1999.2120412707307
+    },
+    {
+      "scenario": "long_wp_north",
+      "episode": 1,
+      "captured_count": 1,
+      "total_waypoints": 1,
+      "crash": false,
+      "total_reward": -34962.36586835845,
+      "terminated_reason": "captured_all",
+      "final_distance_m": 1999.2120412707307
+    },
+    {
+      "scenario": "long_wp_north",
+      "episode": 2,
+      "captured_count": 1,
+      "total_waypoints": 1,
+      "crash": false,
+      "total_reward": -34962.36586835845,
+      "terminated_reason": "captured_all",
+      "final_distance_m": 1999.2120412707307
+    },
+    {
+      "scenario": "three_wp_east",
+      "episode": 0,
+      "captured_count": 2,
+      "total_waypoints": 3,
+      "crash": false,
+      "total_reward": -37337.330365589776,
+      "terminated_reason": "horizon",
+      "final_distance_m": 5100.350635292893
+    },
+    {
+      "scenario": "three_wp_east",
+      "episode": 1,
+      "captured_count": 2,
+      "total_waypoints": 3,
+      "crash": false,
+      "total_reward": -37337.330365589776,
+      "terminated_reason": "horizon",
+      "final_distance_m": 5100.350635292893
+    },
+    {
+      "scenario": "three_wp_east",
+      "episode": 2,
+      "captured_count": 2,
+      "total_waypoints": 3,
+      "crash": false,
+      "total_reward": -37337.330365589776,
+      "terminated_reason": "horizon",
+      "final_distance_m": 5100.350635292893
+    },
+    {
+      "scenario": "three_wp_north",
+      "episode": 0,
+      "captured_count": 1,
+      "total_waypoints": 3,
+      "crash": false,
+      "total_reward": -36385.28897560678,
+      "terminated_reason": "horizon",
+      "final_distance_m": 2051.826223793305
+    },
+    {
+      "scenario": "three_wp_north",
+      "episode": 1,
+      "captured_count": 1,
+      "total_waypoints": 3,
+      "crash": false,
+      "total_reward": -36385.28897560678,
+      "terminated_reason": "horizon",
+      "final_distance_m": 2051.826223793305
+    },
+    {
+      "scenario": "three_wp_north",
+      "episode": 2,
+      "captured_count": 1,
+      "total_waypoints": 3,
+      "crash": false,
+      "total_reward": -36385.28897560678,
+      "terminated_reason": "horizon",
+      "final_distance_m": 2051.826223793305
+    }
+  ],
+  "pass": true
+}

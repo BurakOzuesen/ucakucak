@@ -1,0 +1,80 @@
+{
+  "generated_at": "2026-07-08T13:13:00.433449+00:00",
+  "selected": "ppo_final",
+  "source_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\models\\f16_nav_rl_stage_01_final_agent.zip",
+  "selected_model_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\models\\f16_nav_rl_stage_01_selected_agent.zip",
+  "selection_reason": "Highest mean_captured among crash-free candidates; tie-breakers: three_wp_north, final_distance, saturation",
+  "tie_breakers_used": [
+    "final_higher_mean_captured_than_best",
+    "three_wp_north_favored_final"
+  ],
+  "callback_best_was_not_posthoc_best": true,
+  "saturation_rate": {
+    "ppo_best": 0.0,
+    "ppo_final": 0.0
+  },
+  "candidates": {
+    "ppo_best": {
+      "episodes": 100,
+      "mean_captured_count": 1.25,
+      "capture_ratio": 0.75,
+      "success_rate_full_capture": 0.5,
+      "crash_rate": 0.0,
+      "unsafe_rate": 0.0,
+      "mean_reward": -32264.127660359936,
+      "reward_std": 6856.52199039699,
+      "min_speed_kts": 243.1960762669447,
+      "min_altitude_ft": 7134.099347364157,
+      "max_abs_roll_deg": 57.9288607038845,
+      "mean_final_distance_to_active_wp_m": 2788.6157329434477,
+      "mean_total_waypoints": 2.0
+    },
+    "ppo_final": {
+      "episodes": 100,
+      "mean_captured_count": 1.5,
+      "capture_ratio": 0.8333333333333335,
+      "success_rate_full_capture": 0.5,
+      "crash_rate": 0.0,
+      "unsafe_rate": 0.0,
+      "mean_reward": -32451.368490367913,
+      "reward_std": 6936.233098265794,
+      "min_speed_kts": 243.5283215546501,
+      "min_altitude_ft": 6866.781103309244,
+      "max_abs_roll_deg": 57.94179955565518,
+      "mean_final_distance_to_active_wp_m": 2771.373834343561,
+      "mean_total_waypoints": 2.0
+    }
+  },
+  "per_scenario_three_wp_north": {
+    "ppo_best": {
+      "episodes": 25,
+      "mean_captured_count": 1.0,
+      "capture_ratio": 0.33333333333333337,
+      "success_rate_full_capture": 0.0,
+      "crash_rate": 0.0,
+      "unsafe_rate": 0.0,
+      "mean_reward": -36315.9575585955,
+      "reward_std": 0.0,
+      "min_speed_kts": 246.52368314294344,
+      "min_altitude_ft": 7134.099347364157,
+      "max_abs_roll_deg": 57.92885590859245,
+      "mean_final_distance_to_active_wp_m": 2040.5668899445452,
+      "mean_total_waypoints": 3.0
+    },
+    "ppo_final": {
+      "episodes": 25,
+      "mean_captured_count": 2.0,
+      "capture_ratio": 0.6666666666666667,
+      "success_rate_full_capture": 0.0,
+      "crash_rate": 0.0,
+      "unsafe_rate": 0.0,
+      "mean_reward": -36610.54450995258,
+      "reward_std": 0.0,
+      "min_speed_kts": 247.80233325056304,
+      "min_altitude_ft": 6866.781103309244,
+      "max_abs_roll_deg": 57.94142817659847,
+      "mean_final_distance_to_active_wp_m": 1998.280367465732,
+      "mean_total_waypoints": 3.0
+    }
+  }
+}

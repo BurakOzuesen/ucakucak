@@ -1,0 +1,26 @@
+{
+  "generated_at": "2026-07-08T14:53:37.368448+00:00",
+  "policy": "ppo_selected",
+  "model_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\models\\f16_random_3wp_stage_01_selected_agent.zip",
+  "diagnostic_mode": false,
+  "replays": {
+    "best_success": {
+      "mission_seed": 100,
+      "captured_count": 1,
+      "gif": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\f16_random_3wp_best_replay.gif",
+      "trace_csv": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\f16_random_3wp_replay_trace_best_success.csv"
+    },
+    "typical": {
+      "mission_seed": 456522,
+      "captured_count": 2,
+      "gif": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\f16_random_3wp_typical_replay.gif",
+      "trace_csv": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\f16_random_3wp_replay_trace_typical.csv"
+    },
+    "hard_turn": {
+      "mission_seed": 1001412,
+      "captured_count": 1,
+      "gif": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\f16_random_3wp_hard_turn_replay.gif",
+      "trace_csv": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\f16_random_3wp_replay_trace_hard_turn.csv"
+    }
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "verdict": "F16_WAYPOINT_TEACHER_PARTIAL",
+  "aircraft_config": {
+    "target_speed_kts": 350.0,
+    "target_altitude_ft": 15000.0,
+    "capture_radius_m": 1000.0,
+    "max_bank_deg": 25.0,
+    "max_steps": 4000,
+    "cruise_throttle": 0.8,
+    "elevator_sign": 1.0,
+    "heading_gain": 0.9,
+    "waypoint_scale": "medium"
+  },
+  "scene_results": [
+    {
+      "scene": "long_wp_east",
+      "waypoints": [
+        [
+          4800.0,
+          0.0
+        ]
+      ],
+      "captured_count": 1,
+      "total_waypoints": 1,
+      "all_captured": true,
+      "unsafe": false,
+      "crash": false,
+      "min_speed_kts": 289.93839639943707,
+      "max_speed_kts": 331.69112722423705,
+      "min_altitude_ft": 9999.0,
+      "max_altitude_ft": 14753.702483288944,
+      "max_abs_roll_deg": 4.402934662639614e-09,
+      "max_abs_pitch_deg": 7.070090324063182,
+      "path_length_m": 3801.175034126814,
+      "final_distance_m": 998.7018470669473,
+      "final_distance_to_active_wp_m": 998.7018470669473,
+      "min_distance_to_each_wp_m": [
+        998.7018470669473
+      ],
+      "avg_heading_error_deg": 2.0877883931870842e-09,
+      "final_heading_error_deg": 1.812338723539142e-09,
+      "capture_radius_m": 1000.0,
+      "max_steps": 4000,
+      "terminated_reason": "captured_all",
+      "capture_events": [
+        {
+          "wp": 0,
+          "step": 2366,
+          "dist_m": 998.7018470669473
+        }
+      ],
+      "config": {
+        "capture_radius_m": 1000.0,
+        "max_bank_deg": 25.0,
+        "target_speed_kts": 350.0,
+        "max_steps": 4000,
+        "waypoint_scale": "medium",
+        "heading_gain": 0.9
+      }
+    },
+    {
+      "scene": "long_wp_north",
+      "waypoints": [
+        [
+          0.0,
+          4800.0
+        ]
+      ],
+      "captured_count": 0,
+      "total_waypoints": 1,
+      "all_captured": false,
+      "unsafe": false,
+      "crash": false,
+      "min_speed_kts": 284.8040844844992,
+      "max_speed_kts": 429.0132324892097,
+      "min_altitude_ft": 9999.0,
+      "max_altitude_ft": 14753.702483288944,
+      "max_abs_roll_deg": 27.73305582597751,
+      "max_abs_pitch_deg": 7.070202040446923,
+      "path_length_m": 6892.951267968432,
+      "final_distance_m": 6983.145959468001,
+      "final_distance_to_active_wp_m": 6983.145959468001,
+      "min_distance_to_each_wp_m": [
+        4800.0
+      ],
+      "avg_heading_error_deg": 108.67314990588159,
+      "final_heading_error_deg": 125.28580901805731,
+      "capture_radius_m": 1000.0,
+      "max_steps": 4000,
+      "terminated_reason": "horizon",
+      "capture_events": [],
+      "config": {
+        "capture_radius_m": 1000.0,
+        "max_bank_deg": 25.0,
+        "target_speed_kts": 350.0,
+        "max_steps": 4000,
+        "waypoint_scale": "medium",
+        "heading_gain": 0.9
+      }
+    },
+    {
+      "scene": "three_wp_east",
+      "waypoints": [
+        [
+          3000.0,
+          0.0
+        ],
+        [
+          6000.0,
+          0.0
+        ],
+        [
+          9000.0,
+          0.0
+        ]
+      ],
+      "captured_count": 2,
+      "total_waypoints": 3,
+      "all_captured": false,
+      "unsafe": false,
+      "crash": false,
+      "min_speed_kts": 289.938396399525,
+      "max_speed_kts": 421.3951035996132,
+      "min_altitude_ft": 9999.0,
+      "max_altitude_ft": 14753.702483288944,
+      "max_abs_roll_deg": 4.363396954531516e-09,
+      "max_abs_pitch_deg": 7.070090324063182,
+      "path_length_m": 6947.2899364943905,
+      "final_distance_m": 2053.130817372771,
+      "final_distance_to_active_wp_m": 2053.130817372771,
+      "min_distance_to_each_wp_m": [
+        0.11708232102910489,
+        0.6532619662884862,
+        2053.130817372771
+      ],
+      "avg_heading_error_deg": 1.9870372156560732e-09,
+      "final_heading_error_deg": 1.3325234249350615e-09,
+      "capture_radius_m": 1000.0,
+      "max_steps": 4000,
+      "terminated_reason": "horizon",
+      "capture_events": [
+        {
+          "wp": 0,
+          "step": 1203,
+          "dist_m": 998.823157282558
+        },
+        {
+          "wp": 1,
+          "step": 3042,
+          "dist_m": 998.5677493239373
+        }
+      ],
+      "config": {
+        "capture_radius_m": 1000.0,
+        "max_bank_deg": 25.0,
+        "target_speed_kts": 350.0,
+        "max_steps": 4000,
+        "waypoint_scale": "medium",
+        "heading_gain": 0.9
+      }
+    },
+    {
+      "scene": "three_wp_north",
+      "waypoints": [
+        [
+          0.0,
+          3000.0
+        ],
+        [
+          0.0,
+          6000.0
+        ],
+        [
+          0.0,
+          9000.0
+        ]
+      ],
+      "captured_count": 0,
+      "total_waypoints": 3,
+      "all_captured": false,
+      "unsafe": false,
+      "crash": false,
+      "min_speed_kts": 284.8040844844992,
+      "max_speed_kts": 429.0132324892097,
+      "min_altitude_ft": 9999.0,
+      "max_altitude_ft": 14753.702483288944,
+      "max_abs_roll_deg": 27.73305582597751,
+      "max_abs_pitch_deg": 7.070202040446923,
+      "path_length_m": 6892.951267968432,
+      "final_distance_m": 6504.078501970411,
+      "final_distance_to_active_wp_m": 6504.078501970411,
+      "min_distance_to_each_wp_m": [
+        3000.0,
+        6000.0,
+        9000.0
+      ],
+      "avg_heading_error_deg": 121.24354839238907,
+      "final_heading_error_deg": 140.07791049696164,
+      "capture_radius_m": 1000.0,
+      "max_steps": 4000,
+      "terminated_reason": "horizon",
+      "capture_events": [],
+      "config": {
+        "capture_radius_m": 1000.0,
+        "max_bank_deg": 25.0,
+        "target_speed_kts": 350.0,
+        "max_steps": 4000,
+        "waypoint_scale": "medium",
+        "heading_gain": 0.9
+      }
+    }
+  ],
+  "trace_files": [
+    "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\f16_teacher_trace_long_wp_east.csv",
+    "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\f16_teacher_trace_long_wp_north.csv",
+    "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\f16_teacher_trace_three_wp_east.csv",
+    "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\f16_teacher_trace_three_wp_north.csv"
+  ],
+  "recommended_config": {
+    "init_altitude_ft": 15000.0,
+    "init_speed_kts": 350.0,
+    "target_speed_kts": 350.0,
+    "capture_radius_m": 1000.0,
+    "max_bank_deg": 25.0,
+    "max_steps": 4000,
+    "heading_gain": 0.9,
+    "waypoint_scale": "medium"
+  }
+}

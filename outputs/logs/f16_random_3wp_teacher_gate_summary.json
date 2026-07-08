@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-07-08T14:29:49.757306+00:00",
+  "episodes_easy": 50,
+  "policies": {
+    "teacher": {
+      "episodes": 50,
+      "mean_captured_count": 1.7,
+      "capture_ratio": 0.5666666666666668,
+      "success_rate_3of3": 0.0,
+      "success_rate_2plus": 0.7,
+      "crash_rate": 0.0,
+      "unsafe_rate": 0.0,
+      "mean_reward": -80311.10032561341,
+      "reward_std": 6102.29986838484,
+      "min_speed_kts": 243.46301391559234,
+      "min_altitude_ft": 6897.836060691625,
+      "max_abs_roll_deg": 58.126515040195756,
+      "mean_final_distance": 4349.756971139218,
+      "mean_path_turn_score": 99.43345104880973
+    },
+    "random": {
+      "episodes": 50,
+      "mean_captured_count": 1.64,
+      "capture_ratio": 0.5466666666666667,
+      "success_rate_3of3": 0.0,
+      "success_rate_2plus": 0.64,
+      "crash_rate": 0.0,
+      "unsafe_rate": 0.0,
+      "mean_reward": -80412.90620041732,
+      "reward_std": 5461.076021468544,
+      "min_speed_kts": 239.48964345369455,
+      "min_altitude_ft": 7033.197778426111,
+      "max_abs_roll_deg": 56.29496504519374,
+      "mean_final_distance": 4469.695425330884,
+      "mean_path_turn_score": 99.43345104880973
+    }
+  },
+  "per_turn_bin_teacher_capture_mean": {
+    "low": 1.8928571428571428,
+    "mid": 1.4545454545454546,
+    "high": 0.0
+  },
+  "verdict": "F16_RANDOM_3WP_TEACHER_GATE_PASS",
+  "ppo_training_allowed": true
+}

@@ -1,0 +1,73 @@
+{
+  "demo_mode": "demo_3wp",
+  "teacher_success": true,
+  "demo_seed": 2,
+  "curriculum": {
+    "mode": "demo_3wp",
+    "n_waypoints": 3,
+    "x_ranges_m": [
+      [
+        280.0,
+        320.0
+      ],
+      [
+        580.0,
+        620.0
+      ],
+      [
+        880.0,
+        920.0
+      ]
+    ],
+    "y_range_m": [
+      -25.0,
+      25.0
+    ],
+    "capture_radius_m": 220.0,
+    "max_steps": 4500,
+    "min_safe_altitude_ft": 800.0,
+    "min_safe_speed_kts": 35.0,
+    "max_abs_roll_deg": 90.0,
+    "initial_heading_offset_deg": 0.0,
+    "align_heading_to_waypoint": true,
+    "distance_scale_m": 1200.0,
+    "heading_action_deg": 45.0,
+    "altitude_action_ft": 300.0,
+    "speed_action_kts": 20.0,
+    "difficulty_multiplier": 1.0
+  },
+  "learnability": {
+    "teacher_cruise_altitude_ft": 3000.0,
+    "teacher_cruise_speed_kts": 90.0,
+    "pure_pursuit_max_bearing_error_deg": 35.0,
+    "max_target_heading_change_deg_per_step": 1.0,
+    "recovery_grace_steps": 600,
+    "post_capture_hold_steps": 0,
+    "initial_heading_offset_range_deg": [
+      -3.0,
+      3.0
+    ],
+    "use_pure_pursuit": false,
+    "residual_heading_deg": 15.0,
+    "residual_altitude_ft": 100.0,
+    "residual_speed_kts": 8.0
+  },
+  "ease_notes": [
+    "L1_collinear_tight: curriculum={'max_steps': 4500, 'capture_radius_m': 220.0, 'y_range_m': (-25.0, 25.0), 'x_ranges_m': ((280.0, 320.0), (580.0, 620.0), (880.0, 920.0))}, learnability={}"
+  ],
+  "fixed_waypoints": [
+    [
+      290.46448536997264,
+      -10.075442829293834
+    ],
+    [
+      612.5690296237713,
+      -20.404202893245156
+    ],
+    [
+      904.0040210386262,
+      11.428026340589732
+    ]
+  ],
+  "demo_heading_offset_deg": -1.8725935598003793
+}

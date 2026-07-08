@@ -1,0 +1,16 @@
+{
+  "stage": "full",
+  "verdict": "PASS",
+  "valid_3of3_count": 5,
+  "total_replays": 5,
+  "unique_seeds": true,
+  "unique_waypoints": true,
+  "model_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\models\\randomized_3wp_full_agent.zip",
+  "manifest_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\randomized_3wp_full_replay_manifest.json",
+  "checks": {
+    "artifacts_ok": 5,
+    "capture_valid": 5,
+    "wp_chain_ok": 5,
+    "verify_ok": 5
+  }
+}

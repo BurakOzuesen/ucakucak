@@ -1,0 +1,72 @@
+{
+  "teacher_passed": true,
+  "attempt_id": 9,
+  "label": "ultra_collinear_capture_450",
+  "curriculum": {
+    "mode": "random_3wp_easy",
+    "n_waypoints": 3,
+    "x_ranges_m": [
+      [
+        340.0,
+        380.0
+      ],
+      [
+        480.0,
+        520.0
+      ],
+      [
+        630.0,
+        670.0
+      ]
+    ],
+    "y_range_m": [
+      -25.0,
+      25.0
+    ],
+    "capture_radius_m": 450.0,
+    "max_steps": 4000,
+    "min_safe_altitude_ft": 400.0,
+    "min_safe_speed_kts": 28.0,
+    "max_abs_roll_deg": 120.0,
+    "initial_heading_offset_deg": 0.0,
+    "align_heading_to_waypoint": true,
+    "distance_scale_m": 2000.0,
+    "heading_action_deg": 45.0,
+    "altitude_action_ft": 300.0,
+    "speed_action_kts": 20.0,
+    "difficulty_multiplier": 1.0
+  },
+  "learnability": {
+    "teacher_cruise_altitude_ft": 3000.0,
+    "teacher_cruise_speed_kts": 95.0,
+    "pure_pursuit_max_bearing_error_deg": 10.0,
+    "max_target_heading_change_deg_per_step": 1.0,
+    "recovery_grace_steps": 300,
+    "post_capture_hold_steps": 60,
+    "initial_heading_offset_range_deg": [
+      -5.0,
+      5.0
+    ],
+    "use_pure_pursuit": true,
+    "residual_heading_deg": 20.0,
+    "residual_altitude_ft": 150.0,
+    "residual_speed_kts": 10.0
+  },
+  "metrics": {
+    "attempt_id": 9,
+    "label": "ultra_collinear_capture_450",
+    "episodes": 20,
+    "mean_captured_waypoints": 2.0,
+    "success_rate_all_waypoints": 0.0,
+    "crash_rate": 1.0,
+    "early_crash_rate": 0.0,
+    "timeout_rate": 0.0,
+    "mean_final_distance_m": 571.9523620287887,
+    "mean_reward": -1309.6333277548333,
+    "mean_episode_length": 793.0,
+    "min_altitude_ft_mean": -1.2320580082014203,
+    "min_speed_kts_mean": 3.03307486253737,
+    "max_roll_deg_mean": 179.8980777413946,
+    "max_captured_single_episode": 2
+  }
+}

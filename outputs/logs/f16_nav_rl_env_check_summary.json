@@ -1,0 +1,16 @@
+{
+  "generated_at": "2026-07-08T11:48:25.229096+00:00",
+  "verdict": "PASS",
+  "env_checker_pass": true,
+  "env_checker_error": null,
+  "observation_shape": [
+    16
+  ],
+  "action_shape": [
+    3
+  ],
+  "observation_finite": true,
+  "nan_found": false,
+  "rollout_ok": true,
+  "unsafe_count_in_rollout": 0
+}

@@ -1,0 +1,145 @@
+{
+  "stage": "easy_northbound",
+  "curriculum_mode": "demo_3wp_randomized_easy_northbound",
+  "teacher_passed": true,
+  "curriculum": {
+    "mode": "demo_3wp_randomized_easy_northbound",
+    "n_waypoints": 3,
+    "x_ranges_m": [
+      [
+        -25.0,
+        25.0
+      ],
+      [
+        -25.0,
+        25.0
+      ],
+      [
+        -25.0,
+        25.0
+      ]
+    ],
+    "y_range_m": [
+      -25.0,
+      25.0
+    ],
+    "y_ranges_m": [
+      [
+        280.0,
+        320.0
+      ],
+      [
+        580.0,
+        620.0
+      ],
+      [
+        880.0,
+        920.0
+      ]
+    ],
+    "capture_radius_m": 220.0,
+    "max_steps": 4000,
+    "min_safe_altitude_ft": 800.0,
+    "min_safe_speed_kts": 35.0,
+    "max_abs_roll_deg": 90.0,
+    "initial_heading_offset_deg": 0.0,
+    "align_heading_to_waypoint": true,
+    "distance_scale_m": 1200.0,
+    "heading_action_deg": 45.0,
+    "altitude_action_ft": 300.0,
+    "speed_action_kts": 20.0,
+    "difficulty_multiplier": 1.0
+  },
+  "learnability": {
+    "teacher_cruise_altitude_ft": 3000.0,
+    "teacher_cruise_speed_kts": 90.0,
+    "pure_pursuit_max_bearing_error_deg": 35.0,
+    "max_target_heading_change_deg_per_step": 1.0,
+    "recovery_grace_steps": 600,
+    "post_capture_hold_steps": 10,
+    "initial_heading_offset_range_deg": [
+      -3.0,
+      3.0
+    ],
+    "use_pure_pursuit": false,
+    "residual_heading_deg": 15.0,
+    "residual_altitude_ft": 100.0,
+    "residual_speed_kts": 8.0,
+    "capture_requires_stability": false,
+    "capture_min_speed_kts": 65.0,
+    "capture_min_altitude_ft": 1200.0,
+    "capture_max_roll_deg": 45.0,
+    "capture_max_pitch_deg": 20.0,
+    "lookahead_distance_m": 0.0,
+    "post_capture_recovery_steps": 0,
+    "post_capture_recovery_speed_kts": 95.0,
+    "post_capture_recovery_altitude_ft": 3000.0,
+    "max_bank_deg": 0.0,
+    "energy_aware_guidance": false,
+    "target_cruise_speed_kts": 100.0,
+    "hard_recovery_speed_kts": 65.0,
+    "soft_recovery_speed_kts": 80.0,
+    "recovery_exit_speed_kts": 90.0,
+    "max_bank_normal_deg": 15.0,
+    "max_bank_slow_deg": 8.0,
+    "max_bank_recovery_deg": 5.0,
+    "max_pitch_normal_deg": 8.0,
+    "max_pitch_slow_deg": 3.0,
+    "recovery_pitch_deg": -2.0,
+    "recovery_throttle": 1.0,
+    "cruise_throttle_base": 0.85,
+    "speed_throttle_gain": 0.025,
+    "normal_min_throttle": 0.75,
+    "heading_error_gain_slow_multiplier": 0.3,
+    "altitude_error_pitch_gain_slow_multiplier": 0.0,
+    "altitude_hold_enabled_below_speed_kts": 80.0,
+    "airspeed_first_guidance": true,
+    "af_target_speed_kts": 105.0,
+    "af_min_operational_speed_kts": 85.0,
+    "af_hard_floor_speed_kts": 70.0,
+    "af_absolute_floor_speed_kts": 60.0,
+    "af_normal_max_bank_deg": 12.0,
+    "af_speed_build_max_bank_deg": 8.0,
+    "af_soft_max_bank_deg": 5.0,
+    "af_hard_max_bank_deg": 2.0,
+    "af_hard_recovery_pitch_deg": -5.0,
+    "af_soft_recovery_pitch_deg": -3.0,
+    "af_speed_build_pitch_up_limit_deg": 2.0,
+    "af_normal_pitch_up_limit_deg": 5.0,
+    "af_cruise_throttle_base": 0.9,
+    "af_speed_gain": 0.02,
+    "af_heading_gain_speed_build": 0.5,
+    "af_low_altitude_floor_ft": 1000.0
+  },
+  "reward": {
+    "distance_progress_coef": 0.08,
+    "bearing_penalty_coef": 0.01,
+    "altitude_penalty_coef": 0.0005,
+    "speed_penalty_coef": 0.005,
+    "step_penalty": 0.001,
+    "capture_bonus": 250.0,
+    "mission_bonus": 600.0,
+    "unsafe_penalty": 200.0,
+    "speed_safety_enabled": false,
+    "speed_critical_kts": 70.0,
+    "speed_critical_penalty": 5.0,
+    "speed_safe_low_kts": 85.0,
+    "speed_safe_high_kts": 115.0,
+    "speed_safe_bonus": 0.05
+  },
+  "action": {
+    "residual_action_clip": 0.12,
+    "residual_action_deadband": 0.01
+  },
+  "teacher_metrics": {
+    "mean_captured": 3.0,
+    "max_captured": 3.0,
+    "success_rate_3of3": 1.0,
+    "crash_rate": 0.0,
+    "mean_final_distance": 219.07779986208067,
+    "mean_path_length_m": 698.4227309150259
+  },
+  "ease_notes": [
+    "L1_stage_default"
+  ]
+}

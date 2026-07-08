@@ -1,0 +1,9 @@
+{
+  "generated_at": "2026-07-08T11:51:39.119450+00:00",
+  "episodes": 20,
+  "mean_captured": 1.2,
+  "crash_rate": 0.0,
+  "reward_mean": -41107.08065056466,
+  "nan_free": true,
+  "verdict": "F16_NAV_RL_SMOKE_PPO_PASS"
+}

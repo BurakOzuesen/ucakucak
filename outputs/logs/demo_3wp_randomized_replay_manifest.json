@@ -1,0 +1,104 @@
+{
+  "selection_mode": "best_partial",
+  "attempts": 50,
+  "num_replays": 5,
+  "n_3of3_replays": 0,
+  "replays": [
+    {
+      "slot": 1,
+      "seed": 5007,
+      "captured_count": 2,
+      "final_distance_m": 554.8870016731986,
+      "heading_offset_deg": 5.51876623723321,
+      "wp1_x_m": 369.1255814161491,
+      "wp1_y_m": -79.87600971868106,
+      "wp2_x_m": 574.3274939675364,
+      "wp2_y_m": 16.74262068783608,
+      "wp3_x_m": 866.6311081893551,
+      "wp3_y_m": -170.78632867781698,
+      "paths": {
+        "trace": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\demo_3wp_randomized_replay_01_trace.csv",
+        "gif": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\demo_3wp_randomized_replay_01.gif",
+        "trajectory": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\demo_3wp_randomized_replay_01_trajectory.png",
+        "distance": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\demo_3wp_randomized_replay_01_distance.png"
+      }
+    },
+    {
+      "slot": 2,
+      "seed": 5023,
+      "captured_count": 2,
+      "final_distance_m": 619.6495008772538,
+      "heading_offset_deg": -2.302211444134839,
+      "wp1_x_m": 369.98639729238164,
+      "wp1_y_m": -33.15701420410065,
+      "wp2_x_m": 558.5599015363115,
+      "wp2_y_m": -26.588475021530968,
+      "wp3_x_m": 1043.3878364232587,
+      "wp3_y_m": -33.40871012247379,
+      "paths": {
+        "trace": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\demo_3wp_randomized_replay_02_trace.csv",
+        "gif": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\demo_3wp_randomized_replay_02.gif",
+        "trajectory": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\demo_3wp_randomized_replay_02_trajectory.png",
+        "distance": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\demo_3wp_randomized_replay_02_distance.png"
+      }
+    },
+    {
+      "slot": 3,
+      "seed": 5033,
+      "captured_count": 1,
+      "final_distance_m": 220.65662995166093,
+      "heading_offset_deg": 7.391338498765464,
+      "wp1_x_m": 293.3081726985395,
+      "wp1_y_m": 73.44522838000623,
+      "wp2_x_m": 571.5772739987726,
+      "wp2_y_m": -70.7463679633543,
+      "wp3_x_m": 983.6310502547035,
+      "wp3_y_m": -18.355730818422558,
+      "paths": {
+        "trace": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\demo_3wp_randomized_replay_03_trace.csv",
+        "gif": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\demo_3wp_randomized_replay_03.gif",
+        "trajectory": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\demo_3wp_randomized_replay_03_trajectory.png",
+        "distance": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\demo_3wp_randomized_replay_03_distance.png"
+      }
+    },
+    {
+      "slot": 4,
+      "seed": 5040,
+      "captured_count": 1,
+      "final_distance_m": 321.55086574054815,
+      "heading_offset_deg": 5.528363992038631,
+      "wp1_x_m": 262.48447499873186,
+      "wp1_y_m": 28.483002084522326,
+      "wp2_x_m": 569.4637231656102,
+      "wp2_y_m": 34.637940366464676,
+      "wp3_x_m": 1082.9570864201253,
+      "wp3_y_m": -87.7956840191306,
+      "paths": {
+        "trace": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\demo_3wp_randomized_replay_04_trace.csv",
+        "gif": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\demo_3wp_randomized_replay_04.gif",
+        "trajectory": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\demo_3wp_randomized_replay_04_trajectory.png",
+        "distance": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\demo_3wp_randomized_replay_04_distance.png"
+      }
+    },
+    {
+      "slot": 5,
+      "seed": 5032,
+      "captured_count": 1,
+      "final_distance_m": 361.30852999428595,
+      "heading_offset_deg": -1.6882093385585346,
+      "wp1_x_m": 339.6497076475655,
+      "wp1_y_m": -7.651757893644458,
+      "wp2_x_m": 632.3471024065877,
+      "wp2_y_m": 55.263487032326736,
+      "wp3_x_m": 961.122681386784,
+      "wp3_y_m": -21.932130529756506,
+      "paths": {
+        "trace": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\demo_3wp_randomized_replay_05_trace.csv",
+        "gif": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\demo_3wp_randomized_replay_05.gif",
+        "trajectory": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\demo_3wp_randomized_replay_05_trajectory.png",
+        "distance": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\demo_3wp_randomized_replay_05_distance.png"
+      }
+    }
+  ],
+  "model_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\models\\demo_3wp_randomized_agent.zip"
+}

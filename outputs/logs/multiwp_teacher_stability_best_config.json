@@ -1,0 +1,32 @@
+{
+  "stage": "easy_northbound",
+  "best_variant_id": 3,
+  "best_overrides": {
+    "post_capture_hold_steps": 25,
+    "max_target_heading_change_deg_per_step": 0.25,
+    "capture_requires_stability": false,
+    "lookahead_distance_m": 0.0,
+    "teacher_cruise_speed_kts": 90.0,
+    "max_bank_deg": 15.0,
+    "post_capture_recovery_steps": 200,
+    "use_pure_pursuit": true
+  },
+  "phase1_metrics": {
+    "mean_captured": 1.0,
+    "crash_rate": 1.0,
+    "success_rate_3of3": 0.0,
+    "max_captured": 1.0,
+    "mean_final_distance": 410.2617478870013,
+    "score": -1.4102617478870014
+  },
+  "phase2_metrics": {
+    "mean_captured": 1.05,
+    "crash_rate": 0.85,
+    "success_rate_3of3": 0.0,
+    "max_captured": 2.0,
+    "mean_final_distance": NaN,
+    "score": NaN
+  },
+  "teacher_passed": false,
+  "config_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\randomized_3wp_easy_northbound_strategy_config.json"
+}

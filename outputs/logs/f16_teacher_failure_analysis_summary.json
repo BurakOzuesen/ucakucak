@@ -1,0 +1,78 @@
+{
+  "generated_at": "2026-07-08T10:35:36.834955+00:00",
+  "config": {
+    "target_speed_kts": 350.0,
+    "target_altitude_ft": 15000.0,
+    "capture_radius_m": 1000.0,
+    "max_bank_deg": 25.0,
+    "max_steps": 4000,
+    "heading_gain": 0.9,
+    "waypoint_scale": "medium"
+  },
+  "scene_results": [
+    {
+      "scene": "long_wp_east",
+      "captured_count": 1,
+      "total_waypoints": 1,
+      "failure_category": "PASS",
+      "final_distance_m": NaN,
+      "min_dist_active_wp_m": 998.7018470669473,
+      "avg_heading_error_deg": 2.0877883931870842e-09,
+      "final_heading_error_deg": 1.812338723539142e-09,
+      "max_abs_roll_deg": 4.402934662639614e-09,
+      "terminated_reason": "captured_all",
+      "crash": false
+    },
+    {
+      "scene": "long_wp_north",
+      "captured_count": 0,
+      "total_waypoints": 1,
+      "failure_category": "BANK_LIMIT_TOO_LOW",
+      "final_distance_m": NaN,
+      "min_dist_active_wp_m": 4800.0,
+      "avg_heading_error_deg": 108.67314990588159,
+      "final_heading_error_deg": 125.28580901805731,
+      "max_abs_roll_deg": 27.73305582597751,
+      "terminated_reason": "horizon",
+      "crash": false
+    },
+    {
+      "scene": "three_wp_east",
+      "captured_count": 2,
+      "total_waypoints": 3,
+      "failure_category": "UNKNOWN",
+      "final_distance_m": NaN,
+      "min_dist_active_wp_m": 2053.130817372771,
+      "avg_heading_error_deg": 1.9870372156560732e-09,
+      "final_heading_error_deg": 1.3325234249350615e-09,
+      "max_abs_roll_deg": 4.363396954531516e-09,
+      "terminated_reason": "horizon",
+      "crash": false
+    },
+    {
+      "scene": "three_wp_north",
+      "captured_count": 0,
+      "total_waypoints": 3,
+      "failure_category": "BANK_LIMIT_TOO_LOW",
+      "final_distance_m": NaN,
+      "min_dist_active_wp_m": 3000.0,
+      "avg_heading_error_deg": 121.24354839238907,
+      "final_heading_error_deg": 140.07791049696164,
+      "max_abs_roll_deg": 27.73305582597751,
+      "terminated_reason": "horizon",
+      "crash": false
+    }
+  ],
+  "failure_category_counts": {
+    "PASS": 1,
+    "BANK_LIMIT_TOO_LOW": 2,
+    "UNKNOWN": 1
+  },
+  "east_captured": 3,
+  "north_captured": 0,
+  "prior_logs": {
+    "f16_airspeed_first_teacher_summary": "F16_WAYPOINT_TEACHER_PARTIAL",
+    "f16_smoke_summary": "F16_SMOKE_PASS",
+    "f16_control_sign_audit_summary": "F16_CONTROL_SIGN_PASS"
+  }
+}

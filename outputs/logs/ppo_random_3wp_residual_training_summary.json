@@ -1,0 +1,10 @@
+{
+  "timesteps": 100000,
+  "wall_clock_seconds": 293.6017601490021,
+  "steps_per_second": 340.5974131396565,
+  "episodes": 164,
+  "mean_reward": -765.7642333568581,
+  "capture_rate_ge2": 1.0,
+  "mean_captured": 2.0,
+  "model_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\models\\ppo_random_3wp_residual_best.zip"
+}

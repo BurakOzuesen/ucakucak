@@ -1,0 +1,71 @@
+{
+  "generated_at": "2026-07-08T14:06:32.830663+00:00",
+  "model_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\models\\f16_nav_rl_stage_02_selected_agent.zip",
+  "episodes": 20,
+  "total_steps": 114530,
+  "action_mean": [
+    -0.13435894766991432,
+    -0.06974560753776966,
+    0.15898263272530513
+  ],
+  "action_std": [
+    0.0859351299392386,
+    0.07666389241823526,
+    0.059933300283487666
+  ],
+  "saturation_rate": 0.0,
+  "bank_delta_mean": -0.6525035309544533,
+  "bank_delta_std": 0.8555398541663589,
+  "unsafe_penalty_frequency": 0.0,
+  "progress_reward_mean": 0.286734176757313,
+  "reward_terms": {
+    "capture": {
+      "mean": 0.022701475595913734,
+      "std": 1.5065298545323098
+    },
+    "progress": {
+      "mean": 0.286734176757313,
+      "std": 59.70498104023409
+    },
+    "distance_penalty": {
+      "mean": -5.20455191178462,
+      "std": 1.9189429782139862
+    },
+    "roll_penalty": {
+      "mean": -0.335066477656916,
+      "std": 0.2239207774381253
+    },
+    "altitude_penalty": {
+      "mean": -0.13760551038981933,
+      "std": 0.018921001953471937
+    },
+    "speed_penalty": {
+      "mean": -1.7576940619529073,
+      "std": 1.6003870874166084
+    },
+    "unsafe_penalty": {
+      "mean": 0.0,
+      "std": 0.0
+    }
+  },
+  "stage01_reference": {
+    "saturation_rate": 0.0,
+    "bank_delta_mean": 0.1584563504099323,
+    "unsafe_penalty_frequency": 0.0,
+    "action_mean": [
+      -0.005202299023321074,
+      0.023833144168147455,
+      -0.01214194812121768
+    ]
+  },
+  "stage01_vs_stage02": {
+    "saturation_rate_delta": 0.0,
+    "bank_delta_mean_delta": -0.8109598813643857,
+    "unsafe_penalty_freq_delta": 0.0,
+    "action_mean_delta": [
+      -0.12915664864659326,
+      -0.09357875170591712,
+      0.17112458084652282
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "config": {
+    "target_speed_kts": 275,
+    "max_bank_deg": 55,
+    "heading_gain": 2.0,
+    "capture_radius_m": 2000,
+    "max_steps": 6000,
+    "waypoint_scale_m": 10000.0,
+    "target_altitude_ft": 15000.0,
+    "cruise_throttle": 0.8,
+    "unsafe_max_roll_deg": 80.0
+  },
+  "score": 3.0,
+  "scene_totals": {
+    "long_wp_north": {
+      "captured": 1,
+      "total": 1
+    },
+    "three_wp_north": {
+      "captured": 2,
+      "total": 3
+    }
+  },
+  "verdict": "F16_NORTH_RECOVERY_PARTIAL",
+  "pass_target": true,
+  "strong_target": true,
+  "generated_at": "2026-07-08T11:34:11.623921+00:00"
+}

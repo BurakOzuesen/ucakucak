@@ -1,0 +1,277 @@
+{
+  "generated_at": "2026-07-08T12:14:20.954786+00:00",
+  "episodes_per_policy": 40,
+  "policies": {
+    "teacher": {
+      "episodes": 40,
+      "mean_captured_count": 1.25,
+      "capture_ratio": 0.75,
+      "success_rate_full_capture": 0.5,
+      "crash_rate": 0.0,
+      "unsafe_rate": 0.0,
+      "mean_reward": -32285.53471281993,
+      "min_speed_kts": 243.4630140314862,
+      "min_altitude_ft": 7118.546080771834,
+      "max_abs_roll_deg": 57.93138801093201,
+      "mean_total_waypoints": 2.0
+    },
+    "random": {
+      "episodes": 40,
+      "mean_captured_count": 1.25,
+      "capture_ratio": 0.75,
+      "success_rate_full_capture": 0.5,
+      "crash_rate": 0.0,
+      "unsafe_rate": 0.0,
+      "mean_reward": -32392.63899269508,
+      "min_speed_kts": 233.8431278879381,
+      "min_altitude_ft": 7337.3992670588195,
+      "max_abs_roll_deg": 56.2478058864622,
+      "mean_total_waypoints": 2.0
+    },
+    "ppo_best": {
+      "episodes": 40,
+      "mean_captured_count": 1.25,
+      "capture_ratio": 0.75,
+      "success_rate_full_capture": 0.5,
+      "crash_rate": 0.0,
+      "unsafe_rate": 0.0,
+      "mean_reward": -32264.127660359918,
+      "min_speed_kts": 243.1960762669447,
+      "min_altitude_ft": 7134.099347364157,
+      "max_abs_roll_deg": 57.9288607038845,
+      "mean_total_waypoints": 2.0
+    },
+    "ppo_final": {
+      "episodes": 40,
+      "mean_captured_count": 1.5,
+      "capture_ratio": 0.8333333333333333,
+      "success_rate_full_capture": 0.5,
+      "crash_rate": 0.0,
+      "unsafe_rate": 0.0,
+      "mean_reward": -32451.368490367913,
+      "min_speed_kts": 243.5283215546501,
+      "min_altitude_ft": 6866.781103309244,
+      "max_abs_roll_deg": 57.94179955565518,
+      "mean_total_waypoints": 2.0
+    }
+  },
+  "per_scenario": {
+    "long_wp_east": {
+      "teacher": {
+        "episodes": 10,
+        "mean_captured_count": 1.0,
+        "capture_ratio": 1.0,
+        "success_rate_full_capture": 1.0,
+        "crash_rate": 0.0,
+        "unsafe_rate": 0.0,
+        "mean_reward": -20457.153641724726,
+        "min_speed_kts": 243.4630140314862,
+        "min_altitude_ft": 8474.432238414884,
+        "max_abs_roll_deg": 8.337238773846315e-09,
+        "mean_total_waypoints": 1.0
+      },
+      "random": {
+        "episodes": 10,
+        "mean_captured_count": 1.0,
+        "capture_ratio": 1.0,
+        "success_rate_full_capture": 1.0,
+        "crash_rate": 0.0,
+        "unsafe_rate": 0.0,
+        "mean_reward": -20528.8633084209,
+        "min_speed_kts": 241.6342705873207,
+        "min_altitude_ft": 8422.196659509093,
+        "max_abs_roll_deg": 4.116514973857464,
+        "mean_total_waypoints": 1.0
+      },
+      "ppo_best": {
+        "episodes": 10,
+        "mean_captured_count": 1.0,
+        "capture_ratio": 1.0,
+        "success_rate_full_capture": 1.0,
+        "crash_rate": 0.0,
+        "unsafe_rate": 0.0,
+        "mean_reward": -20474.443009535808,
+        "min_speed_kts": 243.1960762669447,
+        "min_altitude_ft": 8499.288379579782,
+        "max_abs_roll_deg": 0.645923589429335,
+        "mean_total_waypoints": 1.0
+      },
+      "ppo_final": {
+        "episodes": 10,
+        "mean_captured_count": 1.0,
+        "capture_ratio": 1.0,
+        "success_rate_full_capture": 1.0,
+        "crash_rate": 0.0,
+        "unsafe_rate": 0.0,
+        "mean_reward": -20508.52295935335,
+        "min_speed_kts": 243.5283215546501,
+        "min_altitude_ft": 8474.316203471273,
+        "max_abs_roll_deg": 2.7766546393211806,
+        "mean_total_waypoints": 1.0
+      }
+    },
+    "long_wp_north": {
+      "teacher": {
+        "episodes": 10,
+        "mean_captured_count": 1.0,
+        "capture_ratio": 1.0,
+        "success_rate_full_capture": 1.0,
+        "crash_rate": 0.0,
+        "unsafe_rate": 0.0,
+        "mean_reward": -34962.36586835845,
+        "min_speed_kts": 246.61768854040747,
+        "min_altitude_ft": 7381.218126490712,
+        "max_abs_roll_deg": 57.93138801093201,
+        "mean_total_waypoints": 1.0
+      },
+      "random": {
+        "episodes": 10,
+        "mean_captured_count": 1.0,
+        "capture_ratio": 1.0,
+        "success_rate_full_capture": 1.0,
+        "crash_rate": 0.0,
+        "unsafe_rate": 0.0,
+        "mean_reward": -35704.05135732937,
+        "min_speed_kts": 233.8431278879381,
+        "min_altitude_ft": 7492.850518178195,
+        "max_abs_roll_deg": 56.2478058864622,
+        "mean_total_waypoints": 1.0
+      },
+      "ppo_best": {
+        "episodes": 10,
+        "mean_captured_count": 1.0,
+        "capture_ratio": 1.0,
+        "success_rate_full_capture": 1.0,
+        "crash_rate": 0.0,
+        "unsafe_rate": 0.0,
+        "mean_reward": -34971.93759147519,
+        "min_speed_kts": 246.52236392042573,
+        "min_altitude_ft": 7404.9426842182875,
+        "max_abs_roll_deg": 57.9288607038845,
+        "mean_total_waypoints": 1.0
+      },
+      "ppo_final": {
+        "episodes": 10,
+        "mean_captured_count": 1.0,
+        "capture_ratio": 1.0,
+        "success_rate_full_capture": 1.0,
+        "crash_rate": 0.0,
+        "unsafe_rate": 0.0,
+        "mean_reward": -35289.10213547548,
+        "min_speed_kts": 247.8067231376231,
+        "min_altitude_ft": 7067.2321295030415,
+        "max_abs_roll_deg": 57.94179955565518,
+        "mean_total_waypoints": 1.0
+      }
+    },
+    "three_wp_east": {
+      "teacher": {
+        "episodes": 10,
+        "mean_captured_count": 2.0,
+        "capture_ratio": 0.6666666666666667,
+        "success_rate_full_capture": 0.0,
+        "crash_rate": 0.0,
+        "unsafe_rate": 0.0,
+        "mean_reward": -37337.330365589776,
+        "min_speed_kts": 243.46301403155104,
+        "min_altitude_ft": 8474.432238418609,
+        "max_abs_roll_deg": 9.382759354787882e-09,
+        "mean_total_waypoints": 3.0
+      },
+      "random": {
+        "episodes": 10,
+        "mean_captured_count": 2.0,
+        "capture_ratio": 0.6666666666666667,
+        "success_rate_full_capture": 0.0,
+        "crash_rate": 0.0,
+        "unsafe_rate": 0.0,
+        "mean_reward": -37350.78328236261,
+        "min_speed_kts": 240.1321363281127,
+        "min_altitude_ft": 8381.35594151169,
+        "max_abs_roll_deg": 4.786267194619175,
+        "mean_total_waypoints": 3.0
+      },
+      "ppo_best": {
+        "episodes": 10,
+        "mean_captured_count": 2.0,
+        "capture_ratio": 0.6666666666666667,
+        "success_rate_full_capture": 0.0,
+        "crash_rate": 0.0,
+        "unsafe_rate": 0.0,
+        "mean_reward": -37294.172481833186,
+        "min_speed_kts": 243.2218589165361,
+        "min_altitude_ft": 8498.653824061155,
+        "max_abs_roll_deg": 0.6435763484246332,
+        "mean_total_waypoints": 3.0
+      },
+      "ppo_final": {
+        "episodes": 10,
+        "mean_captured_count": 2.0,
+        "capture_ratio": 0.6666666666666667,
+        "success_rate_full_capture": 0.0,
+        "crash_rate": 0.0,
+        "unsafe_rate": 0.0,
+        "mean_reward": -37397.30435669024,
+        "min_speed_kts": 243.5608121722791,
+        "min_altitude_ft": 8488.044962055981,
+        "max_abs_roll_deg": 3.3805328131447983,
+        "mean_total_waypoints": 3.0
+      }
+    },
+    "three_wp_north": {
+      "teacher": {
+        "episodes": 10,
+        "mean_captured_count": 1.0,
+        "capture_ratio": 0.33333333333333337,
+        "success_rate_full_capture": 0.0,
+        "crash_rate": 0.0,
+        "unsafe_rate": 0.0,
+        "mean_reward": -36385.28897560678,
+        "min_speed_kts": 246.61397822970207,
+        "min_altitude_ft": 7118.546080771834,
+        "max_abs_roll_deg": 57.93138801093201,
+        "mean_total_waypoints": 3.0
+      },
+      "random": {
+        "episodes": 10,
+        "mean_captured_count": 1.0,
+        "capture_ratio": 0.33333333333333337,
+        "success_rate_full_capture": 0.0,
+        "crash_rate": 0.0,
+        "unsafe_rate": 0.0,
+        "mean_reward": -35986.858022667446,
+        "min_speed_kts": 233.90454133372808,
+        "min_altitude_ft": 7337.3992670588195,
+        "max_abs_roll_deg": 56.16308355283545,
+        "mean_total_waypoints": 3.0
+      },
+      "ppo_best": {
+        "episodes": 10,
+        "mean_captured_count": 1.0,
+        "capture_ratio": 0.33333333333333337,
+        "success_rate_full_capture": 0.0,
+        "crash_rate": 0.0,
+        "unsafe_rate": 0.0,
+        "mean_reward": -36315.9575585955,
+        "min_speed_kts": 246.52368314294344,
+        "min_altitude_ft": 7134.099347364157,
+        "max_abs_roll_deg": 57.92885590859245,
+        "mean_total_waypoints": 3.0
+      },
+      "ppo_final": {
+        "episodes": 10,
+        "mean_captured_count": 2.0,
+        "capture_ratio": 0.6666666666666667,
+        "success_rate_full_capture": 0.0,
+        "crash_rate": 0.0,
+        "unsafe_rate": 0.0,
+        "mean_reward": -36610.54450995258,
+        "min_speed_kts": 247.80233325056304,
+        "min_altitude_ft": 6866.781103309244,
+        "max_abs_roll_deg": 57.94142817659847,
+        "mean_total_waypoints": 3.0
+      }
+    }
+  },
+  "verdict": "F16_NAV_RL_STAGE_01_STRONG_PASS"
+}

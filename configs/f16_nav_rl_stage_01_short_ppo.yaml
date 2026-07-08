@@ -1,0 +1,76 @@
+stage_name: f16_nav_rl_stage_01_short_ppo
+aircraft: f16
+model_name: f16
+
+initial_condition:
+  altitude_ft: 10000
+  speed_kts: 275
+  heading_deg: random_or_scenario
+
+teacher_config:
+  target_speed_kts: 275
+  max_bank_deg: 55
+  heading_gain: 2.0
+  capture_radius_m: 2000
+  max_steps: 6000
+  waypoint_scale_m: 10000
+  unsafe_max_roll_deg: 75
+  target_altitude_ft: 15000
+  cruise_throttle: 0.8
+
+mission:
+  scenarios:
+    - long_wp_east
+    - long_wp_north
+    - three_wp_east
+    - three_wp_north
+  randomized_heading: true
+  randomized_waypoints: false
+  capture_radius_m: 2000
+
+scenario_sampling:
+  scenarios:
+    - long_wp_east
+    - long_wp_north
+    - three_wp_east
+    - three_wp_north
+  weights:
+    long_wp_east: 0.20
+    long_wp_north: 0.25
+    three_wp_east: 0.25
+    three_wp_north: 0.30
+
+training:
+  algorithm: PPO
+  total_timesteps: 25000
+  optional_continue_timesteps: 50000
+  eval_freq: 5000
+  save_best: true
+  seed: 7101
+
+rl:
+  mode: residual_guidance
+  throttle_mode: teacher_only
+  action_space:
+    - delta_bank_norm
+    - delta_pitch_norm
+    - delta_speed_norm
+  action_limits:
+    delta_bank_deg: 10
+    delta_pitch_deg: 5
+    delta_speed_kts: 25
+
+safety:
+  min_altitude_ft: 3000
+  min_speed_kts: 180
+  max_abs_roll_deg: 75
+  max_abs_pitch_deg: 35
+
+reward:
+  capture_bonus: 100
+  progress_weight: 1.0
+  distance_penalty_weight: 0.001
+  unsafe_penalty: -500
+  roll_penalty_weight: 0.01
+  altitude_penalty_weight: 0.02
+  speed_penalty_weight: 0.02

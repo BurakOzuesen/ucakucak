@@ -1,0 +1,48 @@
+{
+  "started_from": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\models\\demo_3wp_agent.zip",
+  "curriculum_mode": "demo_3wp_randomized",
+  "capture_radius_m": 220.0,
+  "learnability": {
+    "teacher_cruise_altitude_ft": 3000.0,
+    "teacher_cruise_speed_kts": 90.0,
+    "pure_pursuit_max_bearing_error_deg": 35.0,
+    "max_target_heading_change_deg_per_step": 1.0,
+    "recovery_grace_steps": 600,
+    "post_capture_hold_steps": 0,
+    "initial_heading_offset_range_deg": [
+      -8.0,
+      8.0
+    ],
+    "use_pure_pursuit": false,
+    "residual_heading_deg": 15.0,
+    "residual_altitude_ft": 100.0,
+    "residual_speed_kts": 8.0
+  },
+  "total_timesteps": 100000,
+  "total_wall_clock_sec": 648.0212202072144,
+  "steps_per_sec": 154.31593423441214,
+  "nan_chunks_skipped": 0,
+  "nan_aborts": 0,
+  "best_eval": {
+    "mean_captured_waypoints": 1.0,
+    "max_captured_waypoints": 2.0,
+    "success_rate_3of3": 0.0,
+    "mean_final_distance": 560.9853247452544,
+    "mean_reward": -2252.229608465431,
+    "crash_rate": 1.0,
+    "timeout_rate": 0.0,
+    "n_finite_episodes": 20.0
+  },
+  "final_eval": {
+    "timesteps": 100000,
+    "mean_captured_waypoints": 1.0,
+    "max_captured_waypoints": 2.0,
+    "success_rate_3of3": 0.0,
+    "mean_final_distance": 560.9853247452544,
+    "mean_reward": -2252.229608465431,
+    "crash_rate": 1.0,
+    "timeout_rate": 0.0,
+    "n_finite_episodes": 20.0
+  },
+  "model_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\models\\demo_3wp_randomized_agent.zip"
+}

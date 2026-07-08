@@ -1,0 +1,5 @@
+timesteps,mean_captured_waypoints,max_captured_waypoints,success_rate_3of3,crash_rate
+25000,1.0,1.0,0.0,1.0
+50000,1.0,1.0,0.0,1.0
+75000,1.0,1.0,0.0,1.0
+100000,1.0,1.0,0.0,1.0

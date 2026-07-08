@@ -1,0 +1,35 @@
+{
+  "episodes_per_policy": 30,
+  "ppo": {
+    "mean_captured": 0.6666666666666666,
+    "success_rate_3of3": 0.0,
+    "mean_final_distance_m": 484.4417058787539,
+    "mean_reward": -2281.8919166832175,
+    "crash_rate": 1.0,
+    "timeout_rate": 0.0
+  },
+  "random": {
+    "mean_captured": 0.8666666666666667,
+    "success_rate_3of3": 0.0,
+    "mean_final_distance_m": NaN,
+    "mean_reward": -29041.406743968888,
+    "crash_rate": 0.9666666666666667,
+    "timeout_rate": 0.0
+  },
+  "teacher": {
+    "mean_captured": 0.8666666666666667,
+    "success_rate_3of3": 0.0,
+    "mean_final_distance_m": NaN,
+    "mean_reward": -2.5534217846110863e+19,
+    "crash_rate": 0.9666666666666667,
+    "timeout_rate": 0.0
+  },
+  "verdict": "FAIL",
+  "n_3of3_replays": 0,
+  "model_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\models\\demo_3wp_randomized_agent.zip",
+  "csv_paths": {
+    "ppo": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\demo_3wp_randomized_eval_ppo.csv",
+    "random": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\demo_3wp_randomized_eval_random.csv",
+    "teacher": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\demo_3wp_randomized_eval_teacher.csv"
+  }
+}

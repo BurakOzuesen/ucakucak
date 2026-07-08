@@ -1,0 +1,24 @@
+{
+  "stage": "easy_northbound",
+  "best_variant_id": 10,
+  "best_overrides": {
+    "energy_aware_guidance": true,
+    "target_cruise_speed_kts": 100.0,
+    "max_bank_normal_deg": 15.0,
+    "max_bank_slow_deg": 8.0,
+    "recovery_pitch_deg": -2.0,
+    "cruise_throttle_base": 0.9,
+    "speed_throttle_gain": 0.025,
+    "altitude_error_pitch_gain_slow_multiplier": 0.0
+  },
+  "phase2_metrics": {
+    "mean_captured": 0.5833333333333334,
+    "crash_rate": 1.0,
+    "min_speed_kts": 0.0,
+    "mean_final_distance": 848.7491113460943,
+    "success_rate_3of3": 0.0,
+    "max_captured": 2.0,
+    "score": -2.765415778012761
+  },
+  "teacher_passed": false
+}

@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-07-08T12:06:13.353196+00:00",
+  "config": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\configs\\f16_nav_rl_stage_01_short_ppo.yaml",
+  "total_timesteps": 25000,
+  "seed": 7101,
+  "eval_freq": 5000,
+  "episodes_trained": 4,
+  "mean_episode_reward": -36758.35664045811,
+  "mean_episode_captured": 1.25,
+  "nan_aborts": 0,
+  "best_model_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\models\\f16_nav_rl_stage_01_best_agent.zip",
+  "final_model_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\models\\f16_nav_rl_stage_01_final_agent.zip",
+  "monitor_csv": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\f16_nav_rl_stage_01_training_monitor.csv",
+  "verdict": "F16_NAV_RL_STAGE_01_TRAIN_OK"
+}

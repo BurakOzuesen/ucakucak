@@ -1,0 +1,9 @@
+target_speed_kts,max_bank_deg,heading_gain,capture_radius_m,max_steps,waypoint_scale_m,scene,captured_count,total_waypoints,score,final_distance_m,crash,max_abs_roll_deg
+275,55,2.0,2000,6000,10000.0,long_wp_north,1,1,1.0,nan,False,58.64605803379576
+275,55,2.0,2000,6000,10000.0,three_wp_north,2,3,2.0,nan,False,58.64605803379576
+275,65,2.0,2000,6000,10000.0,long_wp_north,1,1,1.0,nan,False,68.62362335452659
+275,65,2.0,2000,6000,10000.0,three_wp_north,2,3,2.0,nan,False,68.62362335452659
+300,55,2.0,2000,6000,10000.0,long_wp_north,1,1,1.0,nan,False,58.349534412588845
+300,55,2.0,2000,6000,10000.0,three_wp_north,2,3,2.0,nan,False,58.349534412588845
+300,65,2.0,2000,6000,10000.0,long_wp_north,1,1,1.0,nan,False,68.33053459296609
+300,65,2.0,2000,6000,10000.0,three_wp_north,2,3,2.0,nan,False,68.33053459296609

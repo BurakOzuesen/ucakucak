@@ -1,0 +1,51 @@
+{
+  "stage": "full",
+  "episodes_per_policy": 100,
+  "output_suffix": "final_100ep",
+  "ppo": {
+    "mean_captured": 2.42,
+    "success_rate_3of3": 0.59,
+    "max_captured": 3.0,
+    "mean_final_distance_m": 2826.2136852860185,
+    "mean_reward": -1994.903198180731,
+    "crash_rate": 0.0,
+    "timeout_rate": 0.41,
+    "mean_path_length_m": 3817.3067910620152,
+    "mean_capture_distance_m": 219.02806602653752,
+    "min_speed_kts": 87.73666343137891
+  },
+  "random": {
+    "mean_captured": 2.45,
+    "success_rate_3of3": 0.56,
+    "max_captured": 3.0,
+    "mean_final_distance_m": 2989.385781609375,
+    "mean_reward": -2231.2099035406823,
+    "crash_rate": 0.0,
+    "timeout_rate": 0.44,
+    "mean_path_length_m": 4021.550091432771,
+    "mean_capture_distance_m": 219.11038691010725,
+    "min_speed_kts": 87.7366770746484
+  },
+  "teacher": {
+    "mean_captured": 2.58,
+    "success_rate_3of3": 0.71,
+    "max_captured": 3.0,
+    "mean_final_distance_m": 2074.287341440489,
+    "mean_reward": -995.8016721578891,
+    "crash_rate": 0.0,
+    "timeout_rate": 0.29,
+    "mean_path_length_m": 2947.6673349329385,
+    "mean_capture_distance_m": 219.07636410030085,
+    "min_speed_kts": 87.73666403556085
+  },
+  "verdict": "FAIL",
+  "model_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\models\\randomized_3wp_full_agent.zip",
+  "commentary": {
+    "ppo_better_than_random": false,
+    "ppo_near_teacher": false,
+    "ppo_teacher_delta": 0.16000000000000014,
+    "crash_near_zero": true,
+    "success_rate_3of3": 0.59,
+    "notes": "PPO mean 2.42 vs random 2.45 vs teacher 2.58; crash 0.00%"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "stage": "full",
+  "policy": "ppo",
+  "selection_mode": "perfect_3of3",
+  "attempts": 10,
+  "n_3of3_replays": 5,
+  "replays": [
+    {
+      "slot": 1,
+      "seed": 6002,
+      "captured_count": 3,
+      "final_distance_m": 218.6961305318307,
+      "heading_offset_deg": -3.057783136120177,
+      "mean_capture_distance_m": 218.9796945404345,
+      "policy": "ppo",
+      "paths": {
+        "trace": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\randomized_3wp_full_replay_01_trace.csv",
+        "capture_events": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\randomized_3wp_full_replay_01_capture_events.csv",
+        "gif": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\randomized_3wp_full_replay_01.gif",
+        "trajectory": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\randomized_3wp_full_replay_01_trajectory.png",
+        "distance": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\randomized_3wp_full_replay_01_distance.png"
+      }
+    },
+    {
+      "slot": 2,
+      "seed": 6004,
+      "captured_count": 3,
+      "final_distance_m": 218.98232616704297,
+      "heading_offset_deg": 0.13248243260138715,
+      "mean_capture_distance_m": 219.27680818633675,
+      "policy": "ppo",
+      "paths": {
+        "trace": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\randomized_3wp_full_replay_02_trace.csv",
+        "capture_events": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\randomized_3wp_full_replay_02_capture_events.csv",
+        "gif": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\randomized_3wp_full_replay_02.gif",
+        "trajectory": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\randomized_3wp_full_replay_02_trajectory.png",
+        "distance": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\randomized_3wp_full_replay_02_distance.png"
+      }
+    },
+    {
+      "slot": 3,
+      "seed": 6005,
+      "captured_count": 3,
+      "final_distance_m": 219.15255489536267,
+      "heading_offset_deg": -1.8826020241451946,
+      "mean_capture_distance_m": 219.1257008411524,
+      "policy": "ppo",
+      "paths": {
+        "trace": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\randomized_3wp_full_replay_03_trace.csv",
+        "capture_events": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\randomized_3wp_full_replay_03_capture_events.csv",
+        "gif": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\randomized_3wp_full_replay_03.gif",
+        "trajectory": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\randomized_3wp_full_replay_03_trajectory.png",
+        "distance": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\randomized_3wp_full_replay_03_distance.png"
+      }
+    },
+    {
+      "slot": 4,
+      "seed": 6007,
+      "captured_count": 3,
+      "final_distance_m": 219.8847371590787,
+      "heading_offset_deg": 4.626805820540135,
+      "mean_capture_distance_m": 219.45957226241842,
+      "policy": "ppo",
+      "paths": {
+        "trace": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\randomized_3wp_full_replay_04_trace.csv",
+        "capture_events": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\randomized_3wp_full_replay_04_capture_events.csv",
+        "gif": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\randomized_3wp_full_replay_04.gif",
+        "trajectory": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\randomized_3wp_full_replay_04_trajectory.png",
+        "distance": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\randomized_3wp_full_replay_04_distance.png"
+      }
+    },
+    {
+      "slot": 5,
+      "seed": 6009,
+      "captured_count": 3,
+      "final_distance_m": 219.39012464060872,
+      "heading_offset_deg": -7.2091462141662,
+      "mean_capture_distance_m": 219.51457898346075,
+      "policy": "ppo",
+      "paths": {
+        "trace": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\randomized_3wp_full_replay_05_trace.csv",
+        "capture_events": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\randomized_3wp_full_replay_05_capture_events.csv",
+        "gif": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\randomized_3wp_full_replay_05.gif",
+        "trajectory": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\randomized_3wp_full_replay_05_trajectory.png",
+        "distance": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\randomized_3wp_full_replay_05_distance.png"
+      }
+    }
+  ],
+  "model_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\models\\randomized_3wp_full_agent.zip"
+}

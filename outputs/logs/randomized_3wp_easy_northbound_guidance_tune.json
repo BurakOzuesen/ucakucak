@@ -1,0 +1,106 @@
+{
+  "stage": "easy_northbound",
+  "best_variant_id": 11,
+  "best_score": -0.20000000000000018,
+  "sweep_metrics": {
+    "mean_captured": 1.4,
+    "crash_rate": 0.8,
+    "success_rate_3of3": 0.2,
+    "max_captured": 3.0
+  },
+  "validated_metrics": {
+    "mean_captured": 1.1,
+    "crash_rate": 1.0,
+    "success_rate_3of3": 0.0,
+    "max_captured": 2.0
+  },
+  "teacher_passed": false,
+  "top_5": [
+    {
+      "variant_id": 11,
+      "score": -0.20000000000000018,
+      "metrics": {
+        "mean_captured": 1.4,
+        "crash_rate": 0.8,
+        "success_rate_3of3": 0.2,
+        "max_captured": 3.0
+      },
+      "learnability": {
+        "use_pure_pursuit": false,
+        "max_target_heading_change_deg_per_step": 0.5,
+        "post_capture_hold_steps": 50,
+        "teacher_cruise_speed_kts": 90.0,
+        "recovery_grace_steps": 800
+      }
+    },
+    {
+      "variant_id": 9,
+      "score": -0.6000000000000001,
+      "metrics": {
+        "mean_captured": 1.0,
+        "crash_rate": 0.8,
+        "success_rate_3of3": 0.0,
+        "max_captured": 1.0
+      },
+      "learnability": {
+        "use_pure_pursuit": false,
+        "max_target_heading_change_deg_per_step": 0.5,
+        "post_capture_hold_steps": 25,
+        "teacher_cruise_speed_kts": 90.0,
+        "recovery_grace_steps": 800
+      }
+    },
+    {
+      "variant_id": 1,
+      "score": -0.8,
+      "metrics": {
+        "mean_captured": 1.2,
+        "crash_rate": 1.0,
+        "success_rate_3of3": 0.0,
+        "max_captured": 2.0
+      },
+      "learnability": {
+        "use_pure_pursuit": true,
+        "max_target_heading_change_deg_per_step": 0.5,
+        "post_capture_hold_steps": 25,
+        "teacher_cruise_speed_kts": 90.0,
+        "recovery_grace_steps": 800
+      }
+    },
+    {
+      "variant_id": 5,
+      "score": -0.8,
+      "metrics": {
+        "mean_captured": 1.2,
+        "crash_rate": 1.0,
+        "success_rate_3of3": 0.0,
+        "max_captured": 2.0
+      },
+      "learnability": {
+        "use_pure_pursuit": true,
+        "max_target_heading_change_deg_per_step": 0.8,
+        "post_capture_hold_steps": 25,
+        "teacher_cruise_speed_kts": 90.0,
+        "recovery_grace_steps": 800
+      }
+    },
+    {
+      "variant_id": 12,
+      "score": -0.8,
+      "metrics": {
+        "mean_captured": 1.2,
+        "crash_rate": 1.0,
+        "success_rate_3of3": 0.0,
+        "max_captured": 2.0
+      },
+      "learnability": {
+        "use_pure_pursuit": false,
+        "max_target_heading_change_deg_per_step": 0.8,
+        "post_capture_hold_steps": 25,
+        "teacher_cruise_speed_kts": 90.0,
+        "recovery_grace_steps": 600
+      }
+    }
+  ],
+  "config_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\randomized_3wp_easy_northbound_strategy_config.json"
+}

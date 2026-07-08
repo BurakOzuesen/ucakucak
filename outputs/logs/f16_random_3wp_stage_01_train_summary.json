@@ -1,0 +1,30 @@
+{
+  "generated_at": "2026-07-08T14:36:46.297779+00:00",
+  "warm_start_model_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\models\\f16_nav_rl_stage_02_selected_agent.zip",
+  "total_timesteps": 30000,
+  "seed": 7401,
+  "nan_aborts": 0,
+  "best_model_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\models\\f16_random_3wp_stage_01_best_agent.zip",
+  "final_model_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\models\\f16_random_3wp_stage_01_final_agent.zip",
+  "eval_points": [
+    {
+      "timestep": 36624,
+      "mean_captured": 1.85,
+      "success_rate_2plus": 0.8,
+      "success_rate_3of3": 0.05
+    },
+    {
+      "timestep": 46624,
+      "mean_captured": 1.85,
+      "success_rate_2plus": 0.8,
+      "success_rate_3of3": 0.05
+    },
+    {
+      "timestep": 56624,
+      "mean_captured": 1.85,
+      "success_rate_2plus": 0.8,
+      "success_rate_3of3": 0.05
+    }
+  ],
+  "verdict": "F16_RANDOM_3WP_TRAIN_OK"
+}

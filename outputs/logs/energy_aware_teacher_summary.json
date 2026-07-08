@@ -1,0 +1,102 @@
+{
+  "scene_stats": {
+    "straight_level_teacher_hold_baseline": {
+      "mean_captured": 0.0,
+      "crash_rate": 1.0,
+      "min_speed_kts": 0.0,
+      "success_3of3_rate": 0.0,
+      "passed": false
+    },
+    "straight_level_teacher_hold_energy": {
+      "mean_captured": 0.0,
+      "crash_rate": 1.0,
+      "min_speed_kts": 0.0,
+      "success_3of3_rate": 0.0,
+      "passed": false
+    },
+    "long_wp_east_1200_baseline": {
+      "mean_captured": 0.0,
+      "crash_rate": 1.0,
+      "min_speed_kts": 0.0,
+      "success_3of3_rate": 0.0,
+      "passed": false
+    },
+    "long_wp_east_1200_energy": {
+      "mean_captured": 0.0,
+      "crash_rate": 1.0,
+      "min_speed_kts": 0.0,
+      "success_3of3_rate": 0.0,
+      "passed": false
+    },
+    "long_wp_north_1200_baseline": {
+      "mean_captured": 0.0,
+      "crash_rate": 1.0,
+      "min_speed_kts": 0.0,
+      "success_3of3_rate": 0.0,
+      "passed": false
+    },
+    "long_wp_north_1200_energy": {
+      "mean_captured": 0.0,
+      "crash_rate": 1.0,
+      "min_speed_kts": 0.0,
+      "success_3of3_rate": 0.0,
+      "passed": false
+    },
+    "three_wp_east_baseline": {
+      "mean_captured": 1.0,
+      "crash_rate": 1.0,
+      "min_speed_kts": 0.0,
+      "success_3of3_rate": 0.0,
+      "passed": false
+    },
+    "three_wp_east_energy": {
+      "mean_captured": 1.0,
+      "crash_rate": 1.0,
+      "min_speed_kts": 0.0,
+      "success_3of3_rate": 0.0,
+      "passed": false
+    },
+    "three_wp_north_baseline": {
+      "mean_captured": 1.0,
+      "crash_rate": 1.0,
+      "min_speed_kts": 0.0,
+      "success_3of3_rate": 0.0,
+      "passed": false
+    },
+    "three_wp_north_energy": {
+      "mean_captured": 1.0,
+      "crash_rate": 1.0,
+      "min_speed_kts": 0.0,
+      "success_3of3_rate": 0.0,
+      "passed": false
+    },
+    "randomized_easy_x_current_baseline": {
+      "mean_captured": 1.0,
+      "crash_rate": 1.0,
+      "min_speed_kts": 0.0,
+      "success_3of3_rate": 0.0,
+      "passed": false
+    },
+    "randomized_easy_x_current_energy": {
+      "mean_captured": 1.0,
+      "crash_rate": 1.0,
+      "min_speed_kts": 0.0,
+      "success_3of3_rate": 0.0,
+      "passed": false
+    },
+    "randomized_easy_y_northbound_baseline": {
+      "mean_captured": 1.0,
+      "crash_rate": 1.0,
+      "min_speed_kts": 0.0,
+      "success_3of3_rate": 0.0,
+      "passed": false
+    },
+    "randomized_easy_y_northbound_energy": {
+      "mean_captured": 1.0,
+      "crash_rate": 1.0,
+      "min_speed_kts": 0.0,
+      "success_3of3_rate": 0.0,
+      "passed": false
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "stage": "easy",
+  "top_k": [
+    {
+      "variant_id": 4,
+      "score": -1.413110309665933,
+      "metrics": {
+        "mean_captured": 1.1,
+        "crash_rate": 1.0,
+        "mean_final_distance": 513.110309665933,
+        "success_rate_3of3": 0.0
+      },
+      "reward_overrides": {
+        "distance_progress_coef": 0.08
+      },
+      "learnability_overrides": {
+        "post_capture_hold_steps": 0,
+        "max_target_heading_change_deg_per_step": 1.2,
+        "use_pure_pursuit": false
+      }
+    },
+    {
+      "variant_id": 0,
+      "score": -1.4197160717802695,
+      "metrics": {
+        "mean_captured": 1.1,
+        "crash_rate": 1.0,
+        "mean_final_distance": 519.7160717802697,
+        "success_rate_3of3": 0.0
+      },
+      "reward_overrides": {
+        "distance_progress_coef": 0.08
+      },
+      "learnability_overrides": {
+        "post_capture_hold_steps": 0,
+        "max_target_heading_change_deg_per_step": 0.8,
+        "use_pure_pursuit": false
+      }
+    },
+    {
+      "variant_id": 9,
+      "score": -1.4984672734718996,
+      "metrics": {
+        "mean_captured": 1.0,
+        "crash_rate": 1.0,
+        "mean_final_distance": 498.46727347189943,
+        "success_rate_3of3": 0.0
+      },
+      "reward_overrides": {
+        "distance_progress_coef": 0.08
+      },
+      "learnability_overrides": {
+        "post_capture_hold_steps": 5,
+        "max_target_heading_change_deg_per_step": 1.0,
+        "use_pure_pursuit": true
+      }
+    }
+  ],
+  "best_variant_id": 4,
+  "best_score": -1.413110309665933,
+  "config_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\randomized_3wp_easy_strategy_config.json"
+}

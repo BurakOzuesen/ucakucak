@@ -1,0 +1,30 @@
+{
+  "stage": "medium",
+  "teacher_passed": true,
+  "best_level": "L1_stage_default",
+  "best_metrics": {
+    "mean_captured": 2.7,
+    "max_captured": 3.0,
+    "success_rate_3of3": 0.7,
+    "crash_rate": 0.0,
+    "mean_final_distance": 2093.520738276423,
+    "mean_path_length_m": 2976.417235569883
+  },
+  "attempts": [
+    {
+      "level": "L1_stage_default",
+      "metrics": {
+        "mean_captured": 2.7,
+        "max_captured": 3.0,
+        "success_rate_3of3": 0.7,
+        "crash_rate": 0.0,
+        "mean_final_distance": 2093.520738276423,
+        "mean_path_length_m": 2976.417235569883
+      },
+      "teacher_passed": true,
+      "curriculum_overrides": {},
+      "learnability_overrides": {}
+    }
+  ],
+  "config_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\randomized_3wp_medium_strategy_config.json"
+}

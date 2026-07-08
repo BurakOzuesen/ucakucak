@@ -1,0 +1,33 @@
+{
+  "config": {
+    "capture_radius_m": 1000,
+    "max_bank_deg": 30,
+    "target_speed_kts": 300,
+    "max_steps": 4000,
+    "target_altitude_ft": 15000.0,
+    "waypoint_scale": "medium",
+    "heading_gain": 0.9,
+    "cruise_throttle": 0.8
+  },
+  "score": 3.0,
+  "scene_totals": {
+    "long_wp_east": {
+      "captured": 1,
+      "total": 1
+    },
+    "long_wp_north": {
+      "captured": 0,
+      "total": 1
+    },
+    "three_wp_east": {
+      "captured": 2,
+      "total": 3
+    },
+    "three_wp_north": {
+      "captured": 0,
+      "total": 3
+    }
+  },
+  "verdict": "F16_WAYPOINT_TEACHER_TUNED_PARTIAL",
+  "generated_at": "2026-07-08T10:36:55.223210+00:00"
+}

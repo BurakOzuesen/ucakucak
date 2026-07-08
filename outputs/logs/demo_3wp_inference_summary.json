@@ -1,0 +1,14 @@
+{
+  "episodes_tried": 1,
+  "chosen_seed": 2,
+  "captured_count": 3,
+  "all_captured": true,
+  "final_distance_m": 218.6214198574454,
+  "episode_length": 1312,
+  "model_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\models\\demo_3wp_agent.zip",
+  "trace_csv": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\demo_3wp_inference_trace.csv",
+  "trajectory_plot": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\demo_3wp_inference_trajectory.png",
+  "distance_plot": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\demo_3wp_inference_distance.png",
+  "replay_gif": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\demo_3wp_inference_replay.gif",
+  "annotated_plot": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\demo_3wp_success_annotated.png"
+}

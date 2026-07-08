@@ -1,0 +1,71 @@
+{
+  "verdict": "F16_THROTTLE_UNCLEAR",
+  "throttle_levels": [
+    0.0,
+    0.3,
+    0.6,
+    1.0
+  ],
+  "hold_steps": 400,
+  "ic": {
+    "altitude_ft": 15000,
+    "speed_kts": 350,
+    "heading_deg": 90
+  },
+  "results": [
+    {
+      "throttle": 0.0,
+      "hold_steps": 400,
+      "speed_start_kts": 331.69112722423705,
+      "speed_end_kts": 328.3581001874152,
+      "speed_delta_kts": -3.333027036821875,
+      "altitude_start_ft": 14753.702483288944,
+      "altitude_end_ft": 14392.949736826122,
+      "altitude_delta_ft": -360.75274646282196,
+      "n2_end": 23.333333333333112,
+      "thrust_end_lbs": 0.0,
+      "trace_len": 400
+    },
+    {
+      "throttle": 0.3,
+      "hold_steps": 400,
+      "speed_start_kts": 331.69112722423705,
+      "speed_end_kts": 328.3581001874152,
+      "speed_delta_kts": -3.333027036821875,
+      "altitude_start_ft": 14753.702483288944,
+      "altitude_end_ft": 14392.949736826122,
+      "altitude_delta_ft": -360.75274646282196,
+      "n2_end": 23.333333333333112,
+      "thrust_end_lbs": 0.0,
+      "trace_len": 400
+    },
+    {
+      "throttle": 0.6,
+      "hold_steps": 400,
+      "speed_start_kts": 331.69112722423705,
+      "speed_end_kts": 328.3581001874152,
+      "speed_delta_kts": -3.333027036821875,
+      "altitude_start_ft": 14753.702483288944,
+      "altitude_end_ft": 14392.949736826122,
+      "altitude_delta_ft": -360.75274646282196,
+      "n2_end": 23.333333333333112,
+      "thrust_end_lbs": 0.0,
+      "trace_len": 400
+    },
+    {
+      "throttle": 1.0,
+      "hold_steps": 400,
+      "speed_start_kts": 331.69112722423705,
+      "speed_end_kts": 328.3581001874152,
+      "speed_delta_kts": -3.333027036821875,
+      "altitude_start_ft": 14753.702483288944,
+      "altitude_end_ft": 14392.949736826122,
+      "altitude_delta_ft": -360.75274646282196,
+      "n2_end": 23.333333333333112,
+      "thrust_end_lbs": 0.0,
+      "trace_len": 400
+    }
+  ],
+  "speed_spread_kts": 0.0,
+  "thrust_spread_lbs": 0.0
+}

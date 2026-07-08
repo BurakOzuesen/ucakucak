@@ -1,0 +1,32 @@
+{
+  "teacher_success": true,
+  "success_seed": 2,
+  "success_level": "L1_collinear_tight",
+  "captured_count": 3,
+  "episode_length": 1312,
+  "final_distance_m": 218.6214198574454,
+  "capture_events": [
+    {
+      "wp": 1,
+      "step": 40,
+      "distance_m": 219.47871866675902
+    },
+    {
+      "wp": 2,
+      "step": 1210,
+      "distance_m": 219.60263036848053
+    },
+    {
+      "wp": 3,
+      "step": 1312,
+      "distance_m": 218.6214198574454
+    }
+  ],
+  "ease_notes": [
+    "L1_collinear_tight: curriculum={'max_steps': 4500, 'capture_radius_m': 220.0, 'y_range_m': (-25.0, 25.0), 'x_ranges_m': ((280.0, 320.0), (580.0, 620.0), (880.0, 920.0))}, learnability={}"
+  ],
+  "config_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\demo_3wp_env_config.json",
+  "trace_csv": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\demo_3wp_teacher_success_trace.csv",
+  "trajectory_plot": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\demo_3wp_teacher_success_trajectory.png",
+  "replay_gif": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\demo_3wp_teacher_success_replay.gif"
+}

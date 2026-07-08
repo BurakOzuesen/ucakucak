@@ -1,0 +1,61 @@
+{
+  "stage": "easy",
+  "teacher_passed": true,
+  "best_level": "L0_demo_config_seed",
+  "best_metrics": {
+    "mean_captured": 3.0,
+    "max_captured": 3.0,
+    "success_rate_3of3": 1.0,
+    "crash_rate": 0.0,
+    "mean_final_distance": 219.00136854420595,
+    "mean_path_length_m": 710.3807734470083
+  },
+  "attempts": [
+    {
+      "level": "L0_demo_config_seed",
+      "metrics": {
+        "mean_captured": 3.0,
+        "max_captured": 3.0,
+        "success_rate_3of3": 1.0,
+        "crash_rate": 0.0,
+        "mean_final_distance": 219.00136854420595,
+        "mean_path_length_m": 710.3807734470083
+      },
+      "teacher_passed": true,
+      "curriculum_overrides": {
+        "x_ranges_m": [
+          [
+            280.0,
+            320.0
+          ],
+          [
+            580.0,
+            620.0
+          ],
+          [
+            880.0,
+            920.0
+          ]
+        ],
+        "y_range_m": [
+          -25.0,
+          25.0
+        ],
+        "y_ranges_m": null,
+        "capture_radius_m": 220.0,
+        "max_steps": 4500
+      },
+      "learnability_overrides": {
+        "initial_heading_offset_range_deg": [
+          -3.0,
+          3.0
+        ],
+        "teacher_cruise_speed_kts": 90.0,
+        "use_pure_pursuit": false,
+        "post_capture_hold_steps": 0,
+        "max_target_heading_change_deg_per_step": 1.0
+      }
+    }
+  ],
+  "config_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\randomized_3wp_easy_strategy_config.json"
+}

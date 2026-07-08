@@ -1,0 +1,4 @@
+variant_id,energy_aware_guidance,target_cruise_speed_kts,max_bank_normal_deg,max_bank_slow_deg,recovery_pitch_deg,cruise_throttle_base,speed_throttle_gain,altitude_error_pitch_gain_slow_multiplier,mean_captured,crash_rate,min_speed_kts,mean_final_distance,success_rate_3of3,max_captured,score
+10,True,100.0,15.0,8.0,-2.0,0.9,0.025,0.0,0.5833333333333334,1.0,0.0,848.7491113460943,0.0,2.0,-2.765415778012761
+7,True,100.0,12.0,8.0,0.0,0.9,0.025,0.25,0.5833333333333334,1.0,0.0,772.2593490120139,0.0,2.0,-2.6889260156786805
+3,True,100.0,12.0,8.0,-2.0,0.9,0.025,0.25,0.5,1.0,0.0,826.0833152419928,0.0,1.0,-2.8260833152419926

@@ -1,0 +1,13 @@
+{
+  "stage": "medium",
+  "started_from": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\models\\randomized_3wp_easy_northbound_agent.zip",
+  "total_timesteps": 25000,
+  "total_wall_clock_sec": 87.53609848022461,
+  "best_eval": {
+    "mean_captured_waypoints": 2.85,
+    "max_captured_waypoints": 3.0,
+    "success_rate_3of3": 0.9,
+    "crash_rate": 0.0
+  },
+  "model_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\models\\randomized_3wp_medium_agent.zip"
+}

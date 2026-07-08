@@ -1,0 +1,133 @@
+{
+  "started_from_model": [
+    "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\models\\random_3wp_until_3of3\\final.zip"
+  ],
+  "total_additional_timesteps": 100000,
+  "total_wall_clock_sec": 249.30901098251343,
+  "steps_per_sec": 401.10864667869555,
+  "best_mean_captured": 3.0,
+  "best_max_captured": 3.0,
+  "best_success_rate_all": 1.0,
+  "best_model_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\models\\random_3wp_until_3of3\\checkpoint_100k.zip",
+  "achieved_3of3_bool": true,
+  "achieved_at_timestep": 100000,
+  "final_env_config": {
+    "teacher_passed": true,
+    "attempt_id": 9,
+    "label": "ultra_collinear_capture_450",
+    "curriculum": {
+      "mode": "random_3wp_easy",
+      "n_waypoints": 3,
+      "x_ranges_m": [
+        [
+          306.0,
+          342.0
+        ],
+        [
+          432.0,
+          468.0
+        ],
+        [
+          567.0,
+          603.0
+        ]
+      ],
+      "y_range_m": [
+        -22.5,
+        22.5
+      ],
+      "capture_radius_m": 472.5,
+      "max_steps": 4000,
+      "min_safe_altitude_ft": 400.0,
+      "min_safe_speed_kts": 28.0,
+      "max_abs_roll_deg": 120.0,
+      "initial_heading_offset_deg": 0.0,
+      "align_heading_to_waypoint": true,
+      "distance_scale_m": 2000.0,
+      "heading_action_deg": 45.0,
+      "altitude_action_ft": 300.0,
+      "speed_action_kts": 20.0,
+      "difficulty_multiplier": 1.0
+    },
+    "learnability": {
+      "teacher_cruise_altitude_ft": 3000.0,
+      "teacher_cruise_speed_kts": 95.0,
+      "pure_pursuit_max_bearing_error_deg": 10.0,
+      "max_target_heading_change_deg_per_step": 1.0,
+      "recovery_grace_steps": 300,
+      "post_capture_hold_steps": 60,
+      "initial_heading_offset_range_deg": [
+        -5.0,
+        5.0
+      ],
+      "use_pure_pursuit": true,
+      "residual_heading_deg": 20.0,
+      "residual_altitude_ft": 150.0,
+      "residual_speed_kts": 10.0
+    },
+    "metrics": {
+      "attempt_id": 9,
+      "label": "ultra_collinear_capture_450",
+      "episodes": 20,
+      "mean_captured_waypoints": 2.0,
+      "success_rate_all_waypoints": 0.0,
+      "crash_rate": 1.0,
+      "early_crash_rate": 0.0,
+      "timeout_rate": 0.0,
+      "mean_final_distance_m": 571.9523620287887,
+      "mean_reward": -1309.6333277548333,
+      "mean_episode_length": 793.0,
+      "min_altitude_ft_mean": -1.2320580082014203,
+      "min_speed_kts_mean": 3.03307486253737,
+      "max_roll_deg_mean": 179.8980777413946,
+      "max_captured_single_episode": 2
+    }
+  },
+  "tuning_notes": [
+    "capture_radius_m 450.0->472.5",
+    "x_ranges_m %10 yak\u0131nla\u015ft\u0131r\u0131ld\u0131",
+    "y_range %10 daralt\u0131ld\u0131"
+  ],
+  "final_eval_ppo": {
+    "mean_captured_waypoints": 3.0,
+    "max_captured_waypoints": 3.0,
+    "success_rate_all_waypoints": 1.0,
+    "mean_final_distance": 472.2957944373139,
+    "median_final_distance": 472.33013578733795,
+    "mean_reward": 919.7231827190373,
+    "crash_rate": 0.0,
+    "timeout_rate": 0.0,
+    "mean_episode_length": 194.08,
+    "best_episode_index": 5.0,
+    "best_episode_captured_count": 3.0
+  },
+  "final_eval_random": {
+    "mean_captured_waypoints": 2.72,
+    "max_captured_waypoints": 3.0,
+    "success_rate_all_waypoints": 0.72,
+    "mean_final_distance": 482.60438561554133,
+    "median_final_distance": 472.3793443795137,
+    "mean_reward": 532.4836295866504,
+    "crash_rate": 0.28,
+    "timeout_rate": 0.0,
+    "mean_episode_length": 233.9,
+    "best_episode_index": 20.0,
+    "best_episode_captured_count": 3.0
+  },
+  "final_eval_teacher": {
+    "mean_captured_waypoints": 2.64,
+    "max_captured_waypoints": 3.0,
+    "success_rate_all_waypoints": 0.64,
+    "mean_final_distance": 491.3634209852369,
+    "median_final_distance": 472.42017254903004,
+    "mean_reward": 161.1515122707144,
+    "crash_rate": 0.36,
+    "timeout_rate": 0.0,
+    "mean_episode_length": 362.96,
+    "best_episode_index": 38.0,
+    "best_episode_captured_count": 3.0
+  },
+  "best_episode_captured_count": 3,
+  "best_episode_final_distance": 471.8635306038266,
+  "status": "PASS"
+}

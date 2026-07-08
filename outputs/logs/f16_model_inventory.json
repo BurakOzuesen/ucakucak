@@ -1,0 +1,65 @@
+{
+  "verdict": "F16_MODEL_FOUND",
+  "f16_model_available": true,
+  "candidate_model_names": [
+    "f16"
+  ],
+  "package_root": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\.venv\\Lib\\site-packages\\jsbsim",
+  "aircraft_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\.venv\\Lib\\site-packages\\jsbsim\\aircraft\\f16",
+  "load_model_candidate": "f16",
+  "load_model_ok": true,
+  "primary_xml": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\.venv\\Lib\\site-packages\\jsbsim\\aircraft\\f16\\f16.xml",
+  "engine_files": [
+    "engine\\F100-PW-229.xml"
+  ],
+  "system_files": [],
+  "script_files": [
+    "scripts\\f16_runway_test.xml",
+    "scripts\\f16_test.xml"
+  ],
+  "control_properties": {
+    "cmd": [
+      "fcs/aileron-cmd-norm",
+      "fcs/elevator-cmd-norm",
+      "fcs/rudder-cmd-norm",
+      "fcs/throttle-cmd-norm"
+    ],
+    "pos": [
+      "fcs/left-aileron-pos-norm",
+      "fcs/elevator-pos-norm",
+      "fcs/rudder-pos-norm",
+      "fcs/throttle-pos-norm"
+    ],
+    "propulsion": [
+      "propulsion/engine[0]/n1",
+      "propulsion/engine[0]/n2",
+      "propulsion/engine[0]/thrust-lbs",
+      "propulsion/total-fuel-lbs",
+      "propulsion/starter_cmd",
+      "propulsion/cutoff_cmd"
+    ],
+    "readable": {
+      "fcs/aileron-cmd-norm": 0.0,
+      "fcs/elevator-cmd-norm": 0.0,
+      "fcs/rudder-cmd-norm": 0.0,
+      "fcs/throttle-cmd-norm": 0.0,
+      "fcs/left-aileron-pos-norm": 0.0,
+      "fcs/elevator-pos-norm": 0.006006249997266851,
+      "fcs/rudder-pos-norm": 2.8194683034087907e-27,
+      "fcs/throttle-pos-norm": 0.0,
+      "propulsion/engine[0]/n1": 0.0,
+      "propulsion/engine[0]/n2": 0.0,
+      "propulsion/engine[0]/thrust-lbs": -1383.1134005805068,
+      "propulsion/total-fuel-lbs": 3000.0,
+      "propulsion/starter_cmd": 0.0,
+      "propulsion/cutoff_cmd": 1.0
+    }
+  },
+  "recommended_initial_condition": {
+    "altitude_ft": 15000,
+    "speed_kts": 350,
+    "heading_deg": 90,
+    "note": "Probed stable in smoke pre-check; 10000/300 and 20000/400 also viable"
+  },
+  "generated_at": "2026-07-08T10:19:45.614583+00:00"
+}

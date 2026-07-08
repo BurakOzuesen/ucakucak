@@ -1,0 +1,20 @@
+{
+  "previous_3of3_claim_valid": false,
+  "original_capture_radius_m": 472.5,
+  "strict_display_radius_m": 150.0,
+  "episode_seed": 50005,
+  "captured_count": 3,
+  "path_length_m": 102.67265342593129,
+  "max_waypoint_distance_from_start_m": 574.2831700455982,
+  "min_capture_distance_m": 327.63733518827587,
+  "max_capture_distance_m": 471.8635306038266,
+  "capture_event_summary": [
+    "WP1: dist 327.6 m / radius 472.5 m (ratio 0.693) strict_valid=True",
+    "WP2: dist 431.9 m / radius 472.5 m (ratio 0.914) strict_valid=True",
+    "WP3: dist 471.9 m / radius 472.5 m (ratio 0.999) strict_valid=True"
+  ],
+  "strict_150_all_valid": false,
+  "physically_visited_waypoints": false,
+  "audited_plot": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\random_3wp_3of3_success_trajectory_audited.png",
+  "capture_events_csv": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\random_3wp_capture_events_audit.csv"
+}

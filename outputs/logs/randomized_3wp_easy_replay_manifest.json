@@ -1,0 +1,84 @@
+{
+  "stage": "easy",
+  "selection_mode": "best_partial",
+  "attempts": 30,
+  "n_3of3_replays": 0,
+  "replays": [
+    {
+      "slot": 1,
+      "seed": 6003,
+      "captured_count": 1,
+      "final_distance_m": 267.58516650881916,
+      "heading_offset_deg": -2.917354618169661,
+      "mean_capture_distance_m": 219.71697274721802,
+      "paths": {
+        "trace": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\randomized_3wp_easy_replay_01_trace.csv",
+        "capture_events": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\randomized_3wp_easy_replay_01_capture_events.csv",
+        "gif": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\randomized_3wp_easy_replay_01.gif",
+        "trajectory": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\randomized_3wp_easy_replay_01_trajectory.png",
+        "distance": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\randomized_3wp_easy_replay_01_distance.png"
+      }
+    },
+    {
+      "slot": 2,
+      "seed": 6006,
+      "captured_count": 1,
+      "final_distance_m": 365.14535273541793,
+      "heading_offset_deg": 0.41823825979617846,
+      "mean_capture_distance_m": 219.52803318067913,
+      "paths": {
+        "trace": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\randomized_3wp_easy_replay_02_trace.csv",
+        "capture_events": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\randomized_3wp_easy_replay_02_capture_events.csv",
+        "gif": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\randomized_3wp_easy_replay_02.gif",
+        "trajectory": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\randomized_3wp_easy_replay_02_trajectory.png",
+        "distance": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\randomized_3wp_easy_replay_02_distance.png"
+      }
+    },
+    {
+      "slot": 3,
+      "seed": 6002,
+      "captured_count": 1,
+      "final_distance_m": 390.39677835150377,
+      "heading_offset_deg": -1.1466686760450664,
+      "mean_capture_distance_m": 219.89674058996457,
+      "paths": {
+        "trace": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\randomized_3wp_easy_replay_03_trace.csv",
+        "capture_events": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\randomized_3wp_easy_replay_03_capture_events.csv",
+        "gif": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\randomized_3wp_easy_replay_03.gif",
+        "trajectory": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\randomized_3wp_easy_replay_03_trajectory.png",
+        "distance": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\randomized_3wp_easy_replay_03_distance.png"
+      }
+    },
+    {
+      "slot": 4,
+      "seed": 6016,
+      "captured_count": 1,
+      "final_distance_m": 390.68967568814173,
+      "heading_offset_deg": -1.1234074287066027,
+      "mean_capture_distance_m": 219.8282474151016,
+      "paths": {
+        "trace": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\randomized_3wp_easy_replay_04_trace.csv",
+        "capture_events": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\randomized_3wp_easy_replay_04_capture_events.csv",
+        "gif": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\randomized_3wp_easy_replay_04.gif",
+        "trajectory": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\randomized_3wp_easy_replay_04_trajectory.png",
+        "distance": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\randomized_3wp_easy_replay_04_distance.png"
+      }
+    },
+    {
+      "slot": 5,
+      "seed": 6004,
+      "captured_count": 1,
+      "final_distance_m": 435.4220768694066,
+      "heading_offset_deg": 0.0496809122255204,
+      "mean_capture_distance_m": 218.61029225538496,
+      "paths": {
+        "trace": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\randomized_3wp_easy_replay_05_trace.csv",
+        "capture_events": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\randomized_3wp_easy_replay_05_capture_events.csv",
+        "gif": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\randomized_3wp_easy_replay_05.gif",
+        "trajectory": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\randomized_3wp_easy_replay_05_trajectory.png",
+        "distance": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\randomized_3wp_easy_replay_05_distance.png"
+      }
+    }
+  ],
+  "model_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\models\\randomized_3wp_easy_agent.zip"
+}

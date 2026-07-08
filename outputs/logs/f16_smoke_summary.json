@@ -1,0 +1,78 @@
+{
+  "verdict": "F16_SMOKE_PASS",
+  "stable_ic": {
+    "altitude_ft": 10000,
+    "speed_kts": 300,
+    "heading_deg": 90
+  },
+  "all_ic_trials": [
+    {
+      "ic": {
+        "altitude_ft": 10000,
+        "speed_kts": 300,
+        "heading_deg": 90
+      },
+      "engine_info": {
+        "n2_after_start": 16.666666666666824,
+        "thrust_lbs": 0.0,
+        "speed_kts": 288.0421476835526
+      },
+      "steps_run": 1500,
+      "unsafe": false,
+      "min_speed_kts": 287.7832268231777,
+      "min_altitude_ft": 7568.307079590857,
+      "max_abs_roll_deg": 1.867483670509032e-14,
+      "max_abs_pitch_deg": 25.98520233649405,
+      "stable_score": 1500
+    },
+    {
+      "ic": {
+        "altitude_ft": 15000,
+        "speed_kts": 350,
+        "heading_deg": 90
+      },
+      "engine_info": {
+        "n2_after_start": 16.666666666666824,
+        "thrust_lbs": 0.0,
+        "speed_kts": 331.70558005116237
+      },
+      "steps_run": 1500,
+      "unsafe": false,
+      "min_speed_kts": 328.2541703315415,
+      "min_altitude_ft": 12597.853593304753,
+      "max_abs_roll_deg": 3.0081347525411655e-14,
+      "max_abs_pitch_deg": 22.294644126460096,
+      "stable_score": 1500
+    },
+    {
+      "ic": {
+        "altitude_ft": 20000,
+        "speed_kts": 400,
+        "heading_deg": 90
+      },
+      "engine_info": {
+        "n2_after_start": 16.666666666666824,
+        "thrust_lbs": 0.0,
+        "speed_kts": 373.99205356277
+      },
+      "steps_run": 1500,
+      "unsafe": false,
+      "min_speed_kts": 364.2389759585012,
+      "min_altitude_ft": 17480.494631782174,
+      "max_abs_roll_deg": 1.3599738492207383e-13,
+      "max_abs_pitch_deg": 20.694939478933176,
+      "stable_score": 1500
+    }
+  ],
+  "engine_thrust_lbs": 0.0,
+  "n2_after_start": 16.666666666666824,
+  "neutral_flight_steps": 1500,
+  "unsafe": false,
+  "min_speed_kts": 287.7832268231777,
+  "min_altitude_ft": 7568.307079590857,
+  "plots": {
+    "speed_altitude": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\f16_smoke_speed_altitude.png",
+    "pitch_roll": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\f16_smoke_pitch_roll.png",
+    "commands": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\f16_smoke_commands.png"
+  }
+}

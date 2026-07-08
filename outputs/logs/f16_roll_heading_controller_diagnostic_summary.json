@@ -1,0 +1,38 @@
+{
+  "generated_at": "2026-07-08T11:33:53.623019+00:00",
+  "config": {
+    "max_bank_deg": 30.0,
+    "heading_gain": 0.9
+  },
+  "scene_summaries": [
+    {
+      "scene": "long_wp_north",
+      "captured_count": 0,
+      "total_waypoints": 1,
+      "failure_category": "BANK_LIMIT_TOO_LOW",
+      "avg_bank_tracking_error_deg": 0.8836600476600586,
+      "max_bank_tracking_error_deg": 30.00000000000001,
+      "aileron_saturation_frac": 0.01475,
+      "early_heading_error_deg": 93.99123187789594,
+      "late_heading_error_deg": 104.17904400179233,
+      "heading_error_decay": -10.187812123896393,
+      "max_roll_to_bank_limit_ratio": 1.1077531448657867,
+      "max_abs_roll_deg": 33.2325943459736
+    },
+    {
+      "scene": "three_wp_north",
+      "captured_count": 0,
+      "total_waypoints": 3,
+      "failure_category": "BANK_LIMIT_TOO_LOW",
+      "avg_bank_tracking_error_deg": 0.8836600476600586,
+      "max_bank_tracking_error_deg": 30.00000000000001,
+      "aileron_saturation_frac": 0.01475,
+      "early_heading_error_deg": 100.50455458753414,
+      "late_heading_error_deg": 122.65883240870797,
+      "heading_error_decay": -22.15427782117382,
+      "max_roll_to_bank_limit_ratio": 1.1077531448657867,
+      "max_abs_roll_deg": 33.2325943459736
+    }
+  ],
+  "primary_category": "BANK_LIMIT_TOO_LOW"
+}

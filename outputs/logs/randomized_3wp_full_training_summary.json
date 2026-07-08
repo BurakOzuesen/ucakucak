@@ -1,0 +1,13 @@
+{
+  "stage": "full",
+  "started_from": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\models\\randomized_3wp_medium_agent.zip",
+  "total_timesteps": 25000,
+  "total_wall_clock_sec": 99.65564918518066,
+  "best_eval": {
+    "mean_captured_waypoints": 2.65,
+    "max_captured_waypoints": 3.0,
+    "success_rate_3of3": 0.75,
+    "crash_rate": 0.0
+  },
+  "model_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\models\\randomized_3wp_full_agent.zip"
+}

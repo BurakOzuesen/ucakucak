@@ -1,0 +1,4 @@
+variant_id,phase1_score,phase2_score,phase2_mean_captured,phase2_crash_rate,post_capture_hold_steps,max_target_heading_change_deg_per_step,capture_requires_stability,lookahead_distance_m,teacher_cruise_speed_kts,max_bank_deg,post_capture_recovery_steps,use_pure_pursuit
+10,nan,-2.27955786045879,0.0,1.0,25,0.25,True,0.0,90.0,12.0,200,True
+3,-1.4102617478870014,nan,1.05,0.85,25,0.25,False,0.0,90.0,15.0,200,True
+0,-1.4439556820246393,-1.442881020365546,1.05,1.0,25,0.25,False,0.0,85.0,12.0,200,True

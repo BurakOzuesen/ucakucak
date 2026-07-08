@@ -1,0 +1,51 @@
+stage_name: f16_random_3wp_stage_00_teacher_gate
+aircraft: f16
+model_name: f16
+
+initial_condition:
+  altitude_ft: 10000
+  speed_kts: 275
+  heading_deg: random
+
+teacher_config:
+  target_speed_kts: 275
+  max_bank_deg: 55
+  heading_gain: 2.0
+  capture_radius_m: 2000
+  max_steps: 8000
+  unsafe_max_roll_deg: 75
+  target_altitude_ft: 15000
+  cruise_throttle: 0.8
+
+mission:
+  type: randomized_nonlinear_3wp
+  num_waypoints: 3
+  randomized_heading: true
+  randomized_waypoints: true
+  curriculum: easy
+  capture_radius_m: 2000
+
+safety:
+  min_altitude_ft: 3000
+  min_speed_kts: 180
+  max_abs_roll_deg: 75
+  max_abs_pitch_deg: 35
+
+rl:
+  mode: residual_guidance
+  throttle_mode: teacher_only
+  action_limits:
+    delta_bank_deg: 10
+    delta_pitch_deg: 5
+    delta_speed_kts: 25
+
+reward:
+  capture_bonus: 150
+  progress_weight: 2.0
+  distance_penalty_weight: 0.0015
+  heading_error_penalty_weight: 0.01
+  final_distance_penalty_weight: 0.002
+  unsafe_penalty: -500
+  roll_penalty_weight: 0.01
+  altitude_penalty_weight: 0.02
+  speed_penalty_weight: 0.02

@@ -1,0 +1,63 @@
+{
+  "adapter_class_seen": {
+    "baseline_demo_assisted": "DemoAssistedGuidanceAdapter",
+    "energy_aware_normal": "EnergyAwareDemoGuidanceAdapter",
+    "energy_aware_sentinel": "EnergyAwareDemoGuidanceAdapter"
+  },
+  "energy_aware_enabled_on_reset": {
+    "baseline_demo_assisted": false,
+    "energy_aware_normal": true,
+    "energy_aware_sentinel": true
+  },
+  "recovery_mode_in_trace": {
+    "baseline_demo_assisted": 0.0,
+    "energy_aware_normal": 0.656,
+    "energy_aware_sentinel": 0.928
+  },
+  "throttle_cmd_delta_baseline_vs_sentinel": 0.15500262372240137,
+  "elevator_cmd_delta_baseline_vs_sentinel": 0.14301966489204293,
+  "pitch_deg_delta_baseline_vs_sentinel": 13.28594895459613,
+  "sentinel_effect_observed": true,
+  "condition_summaries": {
+    "baseline_demo_assisted": {
+      "steps": 1000,
+      "adapter_class": "DemoAssistedGuidanceAdapter",
+      "recovery_active_rate": 0.0,
+      "hard_mode_rate": 0.0,
+      "mean_throttle": 0.8339573762775987,
+      "mean_elevator": 0.2411570096069007,
+      "mean_target_pitch": 2.7558201534292137,
+      "mean_dynamic_bank": 6.87549354156988,
+      "mean_pitch": -32.18392245017847,
+      "mean_roll": -6.123520154094074,
+      "final_speed": 1.0648823552157767
+    },
+    "energy_aware_normal": {
+      "steps": 1000,
+      "adapter_class": "EnergyAwareDemoGuidanceAdapter",
+      "recovery_active_rate": 0.699,
+      "hard_mode_rate": 0.656,
+      "mean_throttle": 0.9382382780036409,
+      "mean_elevator": 0.03156322428248063,
+      "mean_target_pitch": 0.1442207983010803,
+      "mean_dynamic_bank": 7.983,
+      "mean_pitch": -14.268343574892745,
+      "mean_roll": 8.420055799139933,
+      "final_speed": 53.30058059327955
+    },
+    "energy_aware_sentinel": {
+      "steps": 1000,
+      "adapter_class": "EnergyAwareDemoGuidanceAdapter",
+      "recovery_active_rate": 0.954,
+      "hard_mode_rate": 0.928,
+      "mean_throttle": 0.9889600000000001,
+      "mean_elevator": 0.09813734471485779,
+      "mean_target_pitch": -4.64,
+      "mean_dynamic_bank": 2.0,
+      "mean_pitch": -18.89797349558234,
+      "mean_roll": 14.477055712974801,
+      "final_speed": 45.81918857295011
+    }
+  },
+  "verdict": "ENGAGED"
+}

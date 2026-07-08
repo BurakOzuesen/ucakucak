@@ -1,0 +1,16 @@
+scene,seed,captured_count,crashed,min_speed_kts,min_altitude_ft,energy_loss_cause
+straight_level_teacher_hold,0,0,1,1.0229957653959525,-1.60810087621212,excessive_pitch_up
+straight_level_teacher_hold,1,0,1,1.1068217537734144,-1.041374672204256,excessive_pitch_up
+straight_level_teacher_hold,2,0,1,4.362687673644093,-0.9007508493959904,excessive_pitch_up
+long_wp_east_1200,0,0,1,0.6967021609818678,-0.6489199548959732,excessive_pitch_up
+long_wp_east_1200,1,0,1,1.2014922862450719,-0.6916399672627449,excessive_pitch_up
+long_wp_east_1200,2,0,1,1.2594019600048445,-0.5543919205665588,excessive_pitch_up
+long_wp_north_1200,0,0,1,1.2548075085368655,-0.6561220698058605,excessive_pitch_up
+long_wp_north_1200,1,0,1,0.9449429052247919,-0.5292601063847542,excessive_pitch_up
+long_wp_north_1200,2,0,1,0.7768566071781224,-0.43593834713101387,excessive_pitch_up
+three_wp_east,0,1,1,3.2559860178285467,-0.6846689805388451,excessive_pitch_up
+three_wp_east,1,1,1,2.1770730176850055,-0.28483249619603157,excessive_pitch_up
+three_wp_east,2,1,1,2.6156878153957908,-0.604262501001358,excessive_pitch_up
+three_wp_north,0,1,1,2.5237038530713933,-0.32045091316103935,excessive_pitch_up
+three_wp_north,1,1,1,0.006644599481419061,-0.26018112152814865,excessive_pitch_up
+three_wp_north,2,1,1,4.467158388442204,-0.5956078469753265,excessive_pitch_up

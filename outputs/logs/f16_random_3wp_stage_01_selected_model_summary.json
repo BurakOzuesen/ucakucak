@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-07-08T14:53:28.940792+00:00",
+  "selected": "ppo_best",
+  "source_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\models\\f16_random_3wp_stage_01_best_agent.zip",
+  "selected_model_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\models\\f16_random_3wp_stage_01_selected_agent.zip",
+  "metrics": {
+    "episodes": 50,
+    "mean_captured_count": 1.82,
+    "capture_ratio": 0.6066666666666667,
+    "success_rate_3of3": 0.0,
+    "success_rate_2plus": 0.82,
+    "crash_rate": 0.0,
+    "unsafe_rate": 0.0,
+    "mean_reward": -82765.27127677943,
+    "reward_std": 6396.351414756085,
+    "min_speed_kts": 241.75083574980616,
+    "min_altitude_ft": 6579.6617746166885,
+    "max_abs_roll_deg": 58.474033850147755,
+    "mean_final_distance": 4752.910969060534,
+    "mean_path_turn_score": 95.04491676114289
+  },
+  "verdict": "F16_RANDOM_3WP_GIF_READY"
+}

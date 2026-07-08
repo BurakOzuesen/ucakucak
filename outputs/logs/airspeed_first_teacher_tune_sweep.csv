@@ -1,0 +1,3 @@
+variant_id,airspeed_first_guidance,af_target_speed_kts,af_normal_max_bank_deg,af_speed_build_max_bank_deg,af_hard_recovery_pitch_deg,af_soft_recovery_pitch_deg,af_normal_pitch_up_limit_deg,af_speed_build_pitch_up_limit_deg,af_cruise_throttle_base,af_heading_gain_speed_build,mean_captured,crash_rate,min_speed_kts,mean_final_distance,success_rate_3of3,max_captured,score
+1,True,105.0,12.0,8.0,-5.0,-3.0,5.0,2.0,0.9,0.5,2.0,0.0,87.73654936357522,218.9909241619041,1.0,3.0,2.658374569473848
+0,True,105.0,10.0,8.0,-5.0,-3.0,5.0,2.0,0.9,0.5,1.9166666666666667,0.0,87.73654936357522,1135.9359857190527,0.9166666666666666,3.0,1.6580961745833662

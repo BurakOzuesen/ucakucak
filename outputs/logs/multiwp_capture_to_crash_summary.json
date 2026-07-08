@@ -1,0 +1,23 @@
+{
+  "episodes_analyzed": 20,
+  "wp1_capture_stable_at_capture": {
+    "all_criteria_met_rate": 0.0,
+    "speed_gt_60_rate": 1.0,
+    "altitude_gt_1000_rate": 1.0,
+    "roll_lt_45_rate": 1.0,
+    "pitch_lt_20_rate": 0.0
+  },
+  "post_capture_bearing_jump_gt_30deg_rate": 0.2,
+  "post_capture_commanded_heading_jump_gt_15deg_rate": 0.05,
+  "crash_rate_after_wp1": 1.0,
+  "mean_steps_capture_to_crash": 59.8,
+  "crash_cause_distribution": {
+    "low_speed": 20
+  },
+  "primary_crash_cause": "low_speed",
+  "answers": {
+    "wp1_stable_at_capture": false,
+    "bearing_jump_after_capture": false,
+    "commanded_heading_jump_after_capture": false
+  }
+}

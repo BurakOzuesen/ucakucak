@@ -1,0 +1,25 @@
+{
+  "scene_stats": {
+    "single_wp_east_continue": {
+      "pass_rate": 0.0,
+      "crash_rate": 0.0,
+      "post_capture_crash_rate": 1.0
+    },
+    "single_wp_north_continue": {
+      "pass_rate": 0.0,
+      "crash_rate": 0.0,
+      "post_capture_crash_rate": 1.0
+    },
+    "long_wp_east": {
+      "pass_rate": 0.0,
+      "crash_rate": 1.0,
+      "post_capture_crash_rate": 0.0
+    },
+    "long_wp_north": {
+      "pass_rate": 0.0,
+      "crash_rate": 1.0,
+      "post_capture_crash_rate": 0.0
+    }
+  },
+  "episodes": 12
+}

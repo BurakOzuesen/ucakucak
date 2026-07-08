@@ -1,0 +1,35 @@
+{
+  "stage": "easy_northbound",
+  "best_variant_id": 1,
+  "best_overrides": {
+    "airspeed_first_guidance": true,
+    "af_target_speed_kts": 105.0,
+    "af_normal_max_bank_deg": 12.0,
+    "af_speed_build_max_bank_deg": 8.0,
+    "af_hard_recovery_pitch_deg": -5.0,
+    "af_soft_recovery_pitch_deg": -3.0,
+    "af_normal_pitch_up_limit_deg": 5.0,
+    "af_speed_build_pitch_up_limit_deg": 2.0,
+    "af_cruise_throttle_base": 0.9,
+    "af_heading_gain_speed_build": 0.5
+  },
+  "phase2_metrics": {
+    "mean_captured": 2.0,
+    "crash_rate": 0.0,
+    "min_speed_kts": 87.73654936357522,
+    "mean_final_distance": 218.9909241619041,
+    "success_rate_3of3": 1.0,
+    "max_captured": 3.0,
+    "score": 2.658374569473848
+  },
+  "phase3_metrics": {
+    "mean_captured": 3.0,
+    "crash_rate": 0.0,
+    "min_speed_kts": 87.73655858396214,
+    "mean_final_distance": 218.865999061892,
+    "success_rate_3of3": 1.0,
+    "max_captured": 3.0,
+    "score": 3.6584995867777295
+  },
+  "teacher_passed": false
+}

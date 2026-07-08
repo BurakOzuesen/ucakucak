@@ -1,0 +1,15 @@
+{
+  "episodes": 15,
+  "throttle_max_at_low_speed_rate": 1.0,
+  "excessive_pitch_before_low_speed_rate": 1.0,
+  "excessive_bank_before_low_speed_rate": 1.0,
+  "energy_loss_cause_distribution": {
+    "excessive_pitch_up": 15
+  },
+  "primary_energy_loss_cause": "excessive_pitch_up",
+  "answers": {
+    "throttle_reaches_max_at_low_speed": true,
+    "excessive_pitch_before_stall": true,
+    "excessive_bank_before_stall": true
+  }
+}

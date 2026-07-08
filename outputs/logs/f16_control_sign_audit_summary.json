@@ -1,0 +1,96 @@
+{
+  "verdict": "F16_CONTROL_SIGN_PASS",
+  "control_signs": {
+    "elevator": "positive_cmd_pitch_down",
+    "aileron": "positive_cmd_positive_roll",
+    "rudder": "positive_cmd_yaw_effect_observed",
+    "throttle": "unclear"
+  },
+  "pulse_summaries": [
+    {
+      "test": "elevator_pos",
+      "property": "fcs/elevator-cmd-norm",
+      "cmd_value": 0.2,
+      "delta_pitch_deg": -4.4074069165569085,
+      "delta_roll_deg": -7.797217477760883e-15,
+      "delta_heading_deg": 0.0,
+      "delta_speed_kts": -1.193552536730067,
+      "delta_thrust_lbs": 0.0
+    },
+    {
+      "test": "elevator_neg",
+      "property": "fcs/elevator-cmd-norm",
+      "cmd_value": -0.2,
+      "delta_pitch_deg": 2.6820860404493585,
+      "delta_roll_deg": -2.916701705890086e-15,
+      "delta_heading_deg": 0.0,
+      "delta_speed_kts": -1.3962962178804332,
+      "delta_thrust_lbs": 0.0
+    },
+    {
+      "test": "aileron_pos",
+      "property": "fcs/aileron-cmd-norm",
+      "cmd_value": 0.2,
+      "delta_pitch_deg": -0.8788308458258545,
+      "delta_roll_deg": 17.213088706693057,
+      "delta_heading_deg": 0.12829820702683037,
+      "delta_speed_kts": 0.8728724667793699,
+      "delta_thrust_lbs": 0.0
+    },
+    {
+      "test": "aileron_neg",
+      "property": "fcs/aileron-cmd-norm",
+      "cmd_value": -0.2,
+      "delta_pitch_deg": -0.8302430253753545,
+      "delta_roll_deg": -17.25709928157411,
+      "delta_heading_deg": -0.09367596673786238,
+      "delta_speed_kts": -3.0095901293598217,
+      "delta_thrust_lbs": 0.0
+    },
+    {
+      "test": "rudder_pos",
+      "property": "fcs/rudder-cmd-norm",
+      "cmd_value": 0.2,
+      "delta_pitch_deg": -0.8256127261920767,
+      "delta_roll_deg": 0.08310507194280718,
+      "delta_heading_deg": -0.16783312934319383,
+      "delta_speed_kts": -0.9672427709725753,
+      "delta_thrust_lbs": 0.0
+    },
+    {
+      "test": "rudder_neg",
+      "property": "fcs/rudder-cmd-norm",
+      "cmd_value": -0.2,
+      "delta_pitch_deg": -0.8267726914975864,
+      "delta_roll_deg": -0.08294895863856164,
+      "delta_heading_deg": 0.16781144314217045,
+      "delta_speed_kts": -0.949966755546086,
+      "delta_thrust_lbs": 0.0
+    },
+    {
+      "test": "throttle_low",
+      "property": "fcs/throttle-cmd-norm",
+      "cmd_value": 0.3,
+      "delta_pitch_deg": -0.8263632968925645,
+      "delta_roll_deg": -1.5574674359716819e-15,
+      "delta_heading_deg": 0.0,
+      "delta_speed_kts": -0.9585976039400634,
+      "delta_thrust_lbs": 0.0
+    },
+    {
+      "test": "throttle_high",
+      "property": "fcs/throttle-cmd-norm",
+      "cmd_value": 1.0,
+      "delta_pitch_deg": -0.8263632968925645,
+      "delta_roll_deg": -1.5574674359716819e-15,
+      "delta_heading_deg": 0.0,
+      "delta_speed_kts": -0.9585976039400634,
+      "delta_thrust_lbs": 0.0
+    }
+  ],
+  "plots": {
+    "pitch": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\f16_control_sign_pitch_response.png",
+    "roll": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\f16_control_sign_roll_response.png",
+    "throttle": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\f16_control_sign_throttle_response.png"
+  }
+}

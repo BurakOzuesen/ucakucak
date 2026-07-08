@@ -1,0 +1,54 @@
+{
+  "generated_at": "2026-07-08T14:04:17.585188+00:00",
+  "model_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\models\\f16_nav_rl_stage_02_selected_agent.zip",
+  "scenarios": {
+    "long_wp_east": {
+      "captured_count": 1,
+      "total_waypoints": 1,
+      "total_reward": -20508.522959353355,
+      "terminated_reason": "captured_all",
+      "trace_csv": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\f16_nav_rl_stage_02_replay_trace_long_wp_east.csv",
+      "plots": [
+        "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\f16_nav_rl_stage_02_replay_long_wp_east_trajectory_2d.png",
+        "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\f16_nav_rl_stage_02_replay_long_wp_east_trajectory_3d.png"
+      ]
+    },
+    "long_wp_north": {
+      "captured_count": 1,
+      "total_waypoints": 1,
+      "total_reward": -35289.10213547548,
+      "terminated_reason": "captured_all",
+      "trace_csv": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\f16_nav_rl_stage_02_replay_trace_long_wp_north.csv",
+      "plots": [
+        "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\f16_nav_rl_stage_02_replay_long_wp_north_trajectory_2d.png",
+        "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\f16_nav_rl_stage_02_replay_long_wp_north_trajectory_3d.png"
+      ]
+    },
+    "three_wp_east": {
+      "captured_count": 2,
+      "total_waypoints": 3,
+      "total_reward": -37397.304356690234,
+      "terminated_reason": "horizon",
+      "trace_csv": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\f16_nav_rl_stage_02_replay_trace_three_wp_east.csv",
+      "plots": [
+        "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\f16_nav_rl_stage_02_replay_three_wp_east_trajectory_2d.png",
+        "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\f16_nav_rl_stage_02_replay_three_wp_east_trajectory_3d.png"
+      ]
+    },
+    "three_wp_north": {
+      "captured_count": 2,
+      "total_waypoints": 3,
+      "total_reward": -36610.54450995258,
+      "terminated_reason": "horizon",
+      "trace_csv": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\logs\\f16_nav_rl_stage_02_replay_trace_three_wp_north.csv",
+      "plots": [
+        "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\f16_nav_rl_stage_02_replay_three_wp_north_trajectory_2d.png",
+        "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\f16_nav_rl_stage_02_replay_three_wp_north_trajectory_3d.png"
+      ]
+    }
+  },
+  "combined_plots": [
+    "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\f16_nav_rl_stage_02_replay_speed_altitude.png",
+    "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\plots\\f16_nav_rl_stage_02_replay_pitch_roll.png"
+  ]
+}

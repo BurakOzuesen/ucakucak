@@ -1,0 +1,6 @@
+{
+  "generated_at": "2026-07-08T11:50:12.803488+00:00",
+  "total_timesteps": 5000,
+  "model_path": "C:\\Users\\brkoz\\Workspace\\rl-sim-algo-benchmark\\outputs\\models\\f16_nav_rl_smoke_ppo_agent.zip",
+  "verdict": "F16_NAV_RL_SMOKE_PPO_TRAIN_OK"
+}

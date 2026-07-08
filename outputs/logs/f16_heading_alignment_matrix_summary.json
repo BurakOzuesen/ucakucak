@@ -1,0 +1,339 @@
+{
+  "generated_at": "2026-07-08T11:35:12.525936+00:00",
+  "config": {
+    "target_speed_kts": 300.0,
+    "capture_radius_m": 1000.0,
+    "max_bank_deg": 30.0,
+    "max_steps": 4000,
+    "heading_gain": 0.9,
+    "waypoint_scale": "medium",
+    "waypoint_scale_m": null
+  },
+  "decision": {
+    "coord_verdict": "coordinate_bearing_ok_turn_intercept_problem",
+    "coord_detail": "North captures at heading=0 (3/4) -> coordinate/bearing OK; failure at 90 is turn/intercept.",
+    "east_verdict": "east_turn_intercept"
+  },
+  "rows": [
+    {
+      "scenario": "long_wp_east",
+      "init_heading_deg": 0,
+      "captured_count": 0,
+      "total_waypoints": 1,
+      "final_distance_to_active_wp_m": NaN,
+      "min_distance_to_each_wp_m": [
+        4800.0
+      ],
+      "avg_heading_error_deg": 99.28984957639707,
+      "final_heading_error_deg": 114.17754733387562,
+      "max_abs_roll_deg": 32.58054419648056,
+      "max_abs_pitch_deg": 8.20297164685113,
+      "min_speed_kts": 277.3250230955174,
+      "min_altitude_ft": 9999.0,
+      "path_length_m": 6431.154561276849,
+      "terminated_reason": "horizon",
+      "failure_category": "UNKNOWN"
+    },
+    {
+      "scenario": "long_wp_east",
+      "init_heading_deg": 45,
+      "captured_count": 0,
+      "total_waypoints": 1,
+      "final_distance_to_active_wp_m": NaN,
+      "min_distance_to_each_wp_m": [
+        1941.156113498743
+      ],
+      "avg_heading_error_deg": 62.554324111566906,
+      "final_heading_error_deg": 118.83266405216875,
+      "max_abs_roll_deg": 32.590511210865884,
+      "max_abs_pitch_deg": 8.190116931395442,
+      "min_speed_kts": 277.1940792023906,
+      "min_altitude_ft": 9999.0,
+      "path_length_m": 6429.195079708566,
+      "terminated_reason": "horizon",
+      "failure_category": "UNKNOWN"
+    },
+    {
+      "scenario": "long_wp_east",
+      "init_heading_deg": 90,
+      "captured_count": 1,
+      "total_waypoints": 1,
+      "final_distance_to_active_wp_m": NaN,
+      "min_distance_to_each_wp_m": [
+        999.1114512356799
+      ],
+      "avg_heading_error_deg": 1.407516387616576e-09,
+      "final_heading_error_deg": 1.965702267625602e-09,
+      "max_abs_roll_deg": 2.557487204858684e-09,
+      "max_abs_pitch_deg": 8.184965390963045,
+      "min_speed_kts": 262.8171059636709,
+      "min_altitude_ft": 9999.0,
+      "path_length_m": 3800.9654313626465,
+      "terminated_reason": "captured_all",
+      "failure_category": "PASS"
+    },
+    {
+      "scenario": "long_wp_east",
+      "init_heading_deg": 180,
+      "captured_count": 0,
+      "total_waypoints": 1,
+      "final_distance_to_active_wp_m": NaN,
+      "min_distance_to_each_wp_m": [
+        4800.0
+      ],
+      "avg_heading_error_deg": 98.84899326954282,
+      "final_heading_error_deg": 111.33710505229612,
+      "max_abs_roll_deg": 33.229477683996436,
+      "max_abs_pitch_deg": 8.203225283723798,
+      "min_speed_kts": 256.21038941284735,
+      "min_altitude_ft": 9999.0,
+      "path_length_m": 6169.194652428467,
+      "terminated_reason": "horizon",
+      "failure_category": "UNKNOWN"
+    },
+    {
+      "scenario": "long_wp_north",
+      "init_heading_deg": 0,
+      "captured_count": 1,
+      "total_waypoints": 1,
+      "final_distance_to_active_wp_m": NaN,
+      "min_distance_to_each_wp_m": [
+        998.9078656649599
+      ],
+      "avg_heading_error_deg": 0.013555837153813704,
+      "final_heading_error_deg": 0.03476118034677711,
+      "max_abs_roll_deg": 0.030090222488625053,
+      "max_abs_pitch_deg": 8.203171365062468,
+      "min_speed_kts": 262.8623181325337,
+      "min_altitude_ft": 9999.0,
+      "path_length_m": 3801.169278693933,
+      "terminated_reason": "captured_all",
+      "failure_category": "PASS"
+    },
+    {
+      "scenario": "long_wp_north",
+      "init_heading_deg": 45,
+      "captured_count": 0,
+      "total_waypoints": 1,
+      "final_distance_to_active_wp_m": NaN,
+      "min_distance_to_each_wp_m": [
+        1908.1326892193586
+      ],
+      "avg_heading_error_deg": 60.775285180286296,
+      "final_heading_error_deg": 112.36227982303436,
+      "max_abs_roll_deg": 33.23702550193331,
+      "max_abs_pitch_deg": 8.190527494568041,
+      "min_speed_kts": 256.3124378127784,
+      "min_altitude_ft": 9999.0,
+      "path_length_m": 6170.4346035384315,
+      "terminated_reason": "horizon",
+      "failure_category": "BANK_LIMIT_TOO_LOW"
+    },
+    {
+      "scenario": "long_wp_north",
+      "init_heading_deg": 90,
+      "captured_count": 0,
+      "total_waypoints": 1,
+      "final_distance_to_active_wp_m": NaN,
+      "min_distance_to_each_wp_m": [
+        4800.0
+      ],
+      "avg_heading_error_deg": 98.90637961449308,
+      "final_heading_error_deg": 111.3962088287073,
+      "max_abs_roll_deg": 33.2325943459736,
+      "max_abs_pitch_deg": 8.18517580298472,
+      "min_speed_kts": 256.19833683108146,
+      "min_altitude_ft": 9999.0,
+      "path_length_m": 6169.282865780259,
+      "terminated_reason": "horizon",
+      "failure_category": "BANK_LIMIT_TOO_LOW"
+    },
+    {
+      "scenario": "long_wp_north",
+      "init_heading_deg": 180,
+      "captured_count": 0,
+      "total_waypoints": 1,
+      "final_distance_to_active_wp_m": NaN,
+      "min_distance_to_each_wp_m": [
+        4800.0
+      ],
+      "avg_heading_error_deg": 160.79014040967326,
+      "final_heading_error_deg": 147.93828188071473,
+      "max_abs_roll_deg": 33.229477683996436,
+      "max_abs_pitch_deg": 8.203225283723798,
+      "min_speed_kts": 256.21038941284735,
+      "min_altitude_ft": 9999.0,
+      "path_length_m": 6169.194652428467,
+      "terminated_reason": "horizon",
+      "failure_category": "BANK_LIMIT_TOO_LOW"
+    },
+    {
+      "scenario": "three_wp_east",
+      "init_heading_deg": 0,
+      "captured_count": 0,
+      "total_waypoints": 3,
+      "final_distance_to_active_wp_m": NaN,
+      "min_distance_to_each_wp_m": [
+        3000.0,
+        6000.0,
+        8312.108469746046
+      ],
+      "avg_heading_error_deg": 112.92339213748058,
+      "final_heading_error_deg": 131.9372376187547,
+      "max_abs_roll_deg": 32.58054419648056,
+      "max_abs_pitch_deg": 8.20297164685113,
+      "min_speed_kts": 277.3250230955174,
+      "min_altitude_ft": 9999.0,
+      "path_length_m": 6431.154561276849,
+      "terminated_reason": "horizon",
+      "failure_category": "UNKNOWN"
+    },
+    {
+      "scenario": "three_wp_east",
+      "init_heading_deg": 45,
+      "captured_count": 0,
+      "total_waypoints": 3,
+      "final_distance_to_active_wp_m": NaN,
+      "min_distance_to_each_wp_m": [
+        1631.3021126657563,
+        1938.0438219342584,
+        3639.947275276396
+      ],
+      "avg_heading_error_deg": 91.85801087321533,
+      "final_heading_error_deg": 145.28565844157333,
+      "max_abs_roll_deg": 32.590508247863575,
+      "max_abs_pitch_deg": 8.190116931326783,
+      "min_speed_kts": 277.2802229232295,
+      "min_altitude_ft": 9999.0,
+      "path_length_m": 6430.140053682326,
+      "terminated_reason": "horizon",
+      "failure_category": "UNKNOWN"
+    },
+    {
+      "scenario": "three_wp_east",
+      "init_heading_deg": 90,
+      "captured_count": 2,
+      "total_waypoints": 3,
+      "final_distance_to_active_wp_m": NaN,
+      "min_distance_to_each_wp_m": [
+        0.3648690601366982,
+        0.7667514563390813,
+        2733.5981636290935
+      ],
+      "avg_heading_error_deg": 1.4721589138844138e-09,
+      "final_heading_error_deg": 4.5355363909038715e-10,
+      "max_abs_roll_deg": 3.2363322028465804e-09,
+      "max_abs_pitch_deg": 8.184965390963045,
+      "min_speed_kts": 262.8171059636958,
+      "min_altitude_ft": 9999.0,
+      "path_length_m": 6266.906527971933,
+      "terminated_reason": "horizon",
+      "failure_category": "UNKNOWN"
+    },
+    {
+      "scenario": "three_wp_east",
+      "init_heading_deg": 180,
+      "captured_count": 0,
+      "total_waypoints": 3,
+      "final_distance_to_active_wp_m": NaN,
+      "min_distance_to_each_wp_m": [
+        3000.0,
+        6000.0,
+        8287.704281245986
+      ],
+      "avg_heading_error_deg": 112.28979971271684,
+      "final_heading_error_deg": 129.55060779278574,
+      "max_abs_roll_deg": 33.229477683996436,
+      "max_abs_pitch_deg": 8.203225283723798,
+      "min_speed_kts": 256.21038941284735,
+      "min_altitude_ft": 9999.0,
+      "path_length_m": 6169.194652428467,
+      "terminated_reason": "horizon",
+      "failure_category": "UNKNOWN"
+    },
+    {
+      "scenario": "three_wp_north",
+      "init_heading_deg": 0,
+      "captured_count": 2,
+      "total_waypoints": 3,
+      "final_distance_to_active_wp_m": NaN,
+      "min_distance_to_each_wp_m": [
+        0.626781695391405,
+        1.1453183297838052,
+        2733.2976563238417
+      ],
+      "avg_heading_error_deg": 0.01522958820503088,
+      "final_heading_error_deg": 0.017102430225918397,
+      "max_abs_roll_deg": 0.035699966442349504,
+      "max_abs_pitch_deg": 8.203171365219754,
+      "min_speed_kts": 262.8629041463034,
+      "min_altitude_ft": 9999.0,
+      "path_length_m": 6267.207281142615,
+      "terminated_reason": "horizon",
+      "failure_category": "UNKNOWN"
+    },
+    {
+      "scenario": "three_wp_north",
+      "init_heading_deg": 45,
+      "captured_count": 0,
+      "total_waypoints": 3,
+      "final_distance_to_active_wp_m": NaN,
+      "min_distance_to_each_wp_m": [
+        1666.8238299644786,
+        1926.9300963128446,
+        3850.7388882586997
+      ],
+      "avg_heading_error_deg": 90.01615826377689,
+      "final_heading_error_deg": 142.67728802237997,
+      "max_abs_roll_deg": 33.237043706001764,
+      "max_abs_pitch_deg": 8.190527494494749,
+      "min_speed_kts": 256.25356102236884,
+      "min_altitude_ft": 9999.0,
+      "path_length_m": 6169.896607981718,
+      "terminated_reason": "horizon",
+      "failure_category": "BANK_LIMIT_TOO_LOW"
+    },
+    {
+      "scenario": "three_wp_north",
+      "init_heading_deg": 90,
+      "captured_count": 0,
+      "total_waypoints": 3,
+      "final_distance_to_active_wp_m": NaN,
+      "min_distance_to_each_wp_m": [
+        3000.0,
+        6000.0,
+        8295.17361663092
+      ],
+      "avg_heading_error_deg": 112.33619965347758,
+      "final_heading_error_deg": 129.5880509352599,
+      "max_abs_roll_deg": 33.2325943459736,
+      "max_abs_pitch_deg": 8.18517580298472,
+      "min_speed_kts": 256.19833683108146,
+      "min_altitude_ft": 9999.0,
+      "path_length_m": 6169.282865780259,
+      "terminated_reason": "horizon",
+      "failure_category": "BANK_LIMIT_TOO_LOW"
+    },
+    {
+      "scenario": "three_wp_north",
+      "init_heading_deg": 180,
+      "captured_count": 0,
+      "total_waypoints": 3,
+      "final_distance_to_active_wp_m": NaN,
+      "min_distance_to_each_wp_m": [
+        3000.0,
+        6000.0,
+        9000.0
+      ],
+      "avg_heading_error_deg": 162.1855593700247,
+      "final_heading_error_deg": 150.92925576683496,
+      "max_abs_roll_deg": 33.229477683996436,
+      "max_abs_pitch_deg": 8.203225283723798,
+      "min_speed_kts": 256.21038941284735,
+      "min_altitude_ft": 9999.0,
+      "path_length_m": 6169.194652428467,
+      "terminated_reason": "horizon",
+      "failure_category": "BANK_LIMIT_TOO_LOW"
+    }
+  ]
+}

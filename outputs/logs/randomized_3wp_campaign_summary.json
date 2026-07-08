@@ -1,0 +1,33 @@
+{
+  "stages": {
+    "easy": {
+      "stage": "easy",
+      "status": "completed",
+      "teacher": {
+        "mean_captured": 1.0,
+        "max_captured": 1.0,
+        "success_rate_3of3": 0.0,
+        "crash_rate": 0.95,
+        "mean_final_distance": 522.6474576115701,
+        "mean_path_length_m": 404.3738004746395
+      },
+      "teacher_passed": false,
+      "ppo": {
+        "mean_captured": 1.0,
+        "success_rate_3of3": 0.0,
+        "max_captured": 1.0,
+        "mean_final_distance_m": 547.1365726197663,
+        "mean_reward": -2192.071620579945,
+        "crash_rate": 1.0,
+        "timeout_rate": 0.0,
+        "mean_path_length_m": 378.7485163054104,
+        "mean_capture_distance_m": 219.31643742893436
+      },
+      "n_3of3_replays": 0,
+      "verdict": "FAIL",
+      "ppo_gate_passed": false
+    }
+  },
+  "best_stage": null,
+  "verdict": "FAIL"
+}

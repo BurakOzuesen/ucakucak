@@ -1,0 +1,2 @@
+waypoint_index,step,sim_time_sec,aircraft_local_x_m,aircraft_local_y_m,waypoint_x_m,waypoint_y_m,distance_to_waypoint_m,capture_radius_m,captured_bool,distance_ratio,strict_valid,episode
+0,39,3.708333333333323,69.97146308203261,0.588742864886183,288.1639325052436,-12.920741469682673,218.61029225538496,220.0,True,0.9936831466153861,True,4
